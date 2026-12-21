@@ -1,0 +1,30 @@
+{
+  "featured": true,
+  "type": "web",
+  "title": {
+    "en": "NeoLedge Elise Extension: Signing with a USB Token",
+    "fr": "NeoLedge Elise Extension : signature avec token USB"
+  },
+  "year": 2024,
+  "desc": {
+    "en": "Browser extension that lets Elise users sign documents from the web app with their own certificate, including one stored on a USB token. The extension talks to a small program installed on the user’s computer through native messaging. That program, written in C#, reaches the certificate on the token and signs the document. I built about 60% of the solution: the extension in Vue.js, the native messaging host and a command-line tool. The extension is published on the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons.",
+    "fr": "Extension de navigateur qui permet aux utilisateurs d’Elise de signer des documents depuis l’application web avec leur propre certificat, y compris un certificat stocké sur un token USB. L’extension communique avec un petit programme installé sur le poste de l’utilisateur grâce au native messaging. Ce programme, écrit en C#, accède au certificat sur le token et signe le document. J’ai réalisé environ 60 % de la solution : l’extension en Vue.js, l’hôte native messaging et un outil en ligne de commande. L’extension est publiée sur le Chrome Web Store, Microsoft Edge Add-ons et Firefox Add-ons."
+  },
+  "stack": ["Vue.js", "JavaScript", "WebExtensions", "Native Messaging", "C#", ".NET", "USB token", "PDF signature"],
+  "highlights": [
+    { "en": "Sign documents from the browser with a certificate on a USB token", "fr": "Signature de documents depuis le navigateur avec un certificat sur token USB" },
+    { "en": "Native messaging between the extension and a C# host on the user’s computer", "fr": "Native messaging entre l’extension et un hôte C# installé sur le poste" },
+    { "en": "Built about 60% of the solution: extension (Vue.js), native host and CLI", "fr": "Réalisation d’environ 60 % de la solution : extension (Vue.js), hôte natif et CLI" },
+    { "en": "Published on Chrome, Edge and Firefox stores", "fr": "Publiée sur les stores Chrome, Edge et Firefox" }
+  ],
+  "links": {
+    "chrome": "https://chromewebstore.google.com/detail/neoledge-elise-extension/kkpcppodglffonldkbhmapljimjfeilg",
+    "firefox": "https://addons.mozilla.org/fr/firefox/addon/neoledge-elise-extension/",
+    "company": "https://neoledge.com"
+  },
+  "cover": "cover.jpg",
+  "media": [
+    { "type": "img", "src": "cover.jpg", "w": 1600, "h": 1000, "device": "desktop", "caption": { "en": "How signing works: web app, extension, native host, USB token", "fr": "Fonctionnement : application web, extension, hôte natif, token USB" } },
+    { "type": "img", "src": "screen-01.jpg", "w": 730, "h": 462, "device": "desktop", "caption": { "en": "Extension popup", "fr": "Fenêtre de l’extension" } }
+  ]
+}

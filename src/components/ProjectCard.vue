@@ -46,6 +46,15 @@
         <a v-if="p.links?.playstore" class="store" :href="p.links.playstore" target="_blank" rel="noopener" :aria-label="t('ui.playstore')" :title="t('ui.playstore')" @click.stop>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3 13.5 12l-9.9 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1Zm11 8.6 2.4-2.4-11.2-6.4 8.8 8.8Zm0 2.2-8.8 8.8L17 15.5l-2.4-2.4Zm5.6-3.3-2.5-1.4-2.6 2.6 2.6 2.6 2.5-1.4c.8-.5.8-1.9 0-2.4Z"/></svg>
         </a>
+        <a v-if="p.links?.chrome" class="store" :href="p.links.chrome" target="_blank" rel="noopener" :aria-label="t('ui.chrome')" :title="t('ui.chrome')" @click.stop>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5Z"/></svg>
+        </a>
+        <a v-if="p.links?.edge" class="store" :href="p.links.edge" target="_blank" rel="noopener" :aria-label="t('ui.edge')" :title="t('ui.edge')" @click.stop>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5Z"/></svg>
+        </a>
+        <a v-if="p.links?.firefox" class="store" :href="p.links.firefox" target="_blank" rel="noopener" :aria-label="t('ui.firefox')" :title="t('ui.firefox')" @click.stop>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5Z"/></svg>
+        </a>
       </div>
     </div>
   </li>

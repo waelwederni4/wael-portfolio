@@ -100,7 +100,10 @@
     "orientation": "Orientation",
     "zoom": "Zoom",
     "reset": "Réinitialiser",
-    "featured": "À la une"
+    "featured": "À la une",
+    "chrome": "Chrome Web Store",
+    "edge": "Edge Add-ons",
+    "firefox": "Firefox Add-ons"
   },
   "types": {
     "mobile": "Mobile",

@@ -52,6 +52,30 @@
             rel="noopener"
             :aria-label="t('ui.appstore') || 'Store'"
           >{{ t('ui.appstore') || 'Store' }}</a>
+          <a
+            v-if="p?.links?.chrome"
+            class="btn ghost"
+            :href="p.links.chrome"
+            target="_blank"
+            rel="noopener"
+            :aria-label="t('ui.chrome')"
+          >{{ t('ui.chrome') }}</a>
+          <a
+            v-if="p?.links?.edge"
+            class="btn ghost"
+            :href="p.links.edge"
+            target="_blank"
+            rel="noopener"
+            :aria-label="t('ui.edge')"
+          >{{ t('ui.edge') }}</a>
+          <a
+            v-if="p?.links?.firefox"
+            class="btn ghost"
+            :href="p.links.firefox"
+            target="_blank"
+            rel="noopener"
+            :aria-label="t('ui.firefox')"
+          >{{ t('ui.firefox') }}</a>
           <button
             ref="closeBtn"
             class="btn"
