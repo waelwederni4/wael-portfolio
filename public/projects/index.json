@@ -11,8 +11,8 @@
       "featured": true,
       "period": "",
       "desc": {
-        "en": "New Elise mobile app for iOS and Android, rebuilt with Capacitor and Vue.js to replace the Xamarin app. As technical lead for mobile, I own its design, development and releases: custom native plugins in Swift and Java, OpenID Connect sign-in (Microsoft Entra ID, Keycloak), QR code server connection, task and workflow inbox (for action, validation, signature), document explorer and the Elise AI assistant that summarises documents and answers questions about them.",
-        "fr": "Nouvelle application mobile Elise pour iOS et Android, refondue avec Capacitor et Vue.js pour remplacer l’application Xamarin. En tant que lead technique mobile, je pilote sa conception, son développement et ses publications : plugins natifs en Swift et Java, authentification OpenID Connect (Microsoft Entra ID, Keycloak), connexion au serveur par QR code, corbeille de tâches et circuits (pour action, validation, signature), explorateur de documents et l’assistant IA Elise qui résume les documents et répond aux questions."
+        "en": "New Elise mobile app for iOS and Android, rebuilt with Capacitor and Vue.js to replace the Xamarin app. As technical lead for mobile, I own its design, development and releases: custom native plugins in Swift and Java, OpenID Connect sign-in (Microsoft Entra ID, Keycloak, ProConnect), biometric login (Face ID, Touch ID, fingerprint), QR code server connection, task and workflow inbox (for action, validation, signature), document explorer and the Elise AI assistant that summarises documents and answers questions about them.",
+        "fr": "Nouvelle application mobile Elise pour iOS et Android, refondue avec Capacitor et Vue.js pour remplacer l’application Xamarin. En tant que lead technique mobile, je pilote sa conception, son développement et ses publications : plugins natifs en Swift et Java, authentification OpenID Connect (Microsoft Entra ID, Keycloak, ProConnect), connexion biométrique (Face ID, Touch ID, empreinte), connexion au serveur par QR code, corbeille de tâches et circuits (pour action, validation, signature), explorateur de documents et l’assistant IA Elise qui résume les documents et répond aux questions."
       },
       "stack": [
         "Capacitor",
@@ -23,6 +23,8 @@
         "OpenID Connect",
         "Entra ID",
         "Keycloak",
+        "ProConnect",
+        "Biometrics",
         "Azure DevOps"
       ],
       "highlights": [
@@ -31,12 +33,12 @@
           "fr": "Refonte de l’application Xamarin avec Capacitor et Vue.js pour iOS et Android"
         },
         {
-          "en": "Custom native plugins in Swift and Java: advanced WebView, file download, fingerprint authentication",
-          "fr": "Plugins natifs en Swift et Java : WebView avancée, téléchargement de fichiers, authentification par empreinte"
+          "en": "Biometric login with Face ID, Touch ID and fingerprint, with tokens kept in the Keychain / Keystore",
+          "fr": "Connexion biométrique avec Face ID, Touch ID et empreinte, jetons protégés dans le Keychain / Keystore"
         },
         {
-          "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak, plus server connection by QR code",
-          "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak, et connexion au serveur par QR code"
+          "en": "OpenID Connect sign-in with Microsoft Entra ID, Keycloak and ProConnect, plus server connection by QR code",
+          "fr": "Authentification OpenID Connect avec Microsoft Entra ID, Keycloak et ProConnect, et connexion au serveur par QR code"
         },
         {
           "en": "Task inbox for action, validation and signature, with a document explorer",

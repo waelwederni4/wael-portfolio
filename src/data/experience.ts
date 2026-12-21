@@ -8,8 +8,8 @@ export const experiences: Experience[] = [
     type: 'fulltime',
     bullets: [
       { en: 'Lead the design, development and maintenance of the company’s Android and iOS apps (Capacitor, Vue.js), used by 50+ business clients, and mentor 2 developers', fr: 'Pilotage de la conception, du développement et de la maintenance des applications Android et iOS (Capacitor, Vue.js), utilisées par 50+ clients entreprises, et encadrement de 2 développeurs' },
-      { en: 'Built native plugins in Java and Swift for an advanced WebView, a WebView-to-native bridge, file downloads and fingerprint login', fr: 'Développement de plugins natifs en Java et Swift pour une WebView avancée, un pont WebView-natif, le téléchargement de fichiers et la connexion par empreinte' },
-      { en: 'Set up OpenID Connect sign-in with Microsoft Entra ID (Azure AD) and Keycloak, and fix redirect and callback issues for each client’s setup', fr: 'Mise en place de l’authentification OpenID Connect avec Microsoft Entra ID (Azure AD) et Keycloak, et résolution des problèmes de redirection propres à chaque client' },
+      { en: 'Built native plugins in Java and Swift for an advanced WebView, a WebView-to-native bridge, file downloads and biometric login (Face ID, Touch ID, fingerprint) with tokens kept in the Keychain / Keystore', fr: 'Développement de plugins natifs en Java et Swift pour une WebView avancée, un pont WebView-natif, le téléchargement de fichiers et la connexion biométrique (Face ID, Touch ID, empreinte) avec jetons protégés dans le Keychain / Keystore' },
+      { en: 'Set up OpenID Connect sign-in on the web and mobile apps with Microsoft Entra ID (Azure AD), Keycloak and ProConnect, the French government’s sign-in for professionals', fr: 'Mise en place de l’authentification OpenID Connect sur le web et le mobile avec Microsoft Entra ID (Azure AD), Keycloak et ProConnect, l’identité des professionnels de l’État' },
       { en: 'Led major updates and migrations of a native Xamarin app, which made it more stable and faster', fr: 'Mises à jour majeures et migrations d’une application native Xamarin, devenue plus stable et plus rapide' },
       { en: 'Added PDF viewing, annotation and digital signature with iText and Pdfium, including server-side signing in ASP.NET and the UWP / WPF e-signature apps', fr: 'Visualisation, annotation et signature électronique de PDF avec iText et Pdfium, dont la signature côté serveur (ASP.NET) et les applications UWP / WPF' },
       { en: 'Built about 60% of a solution that lets users sign documents from their web browser (browser extension, CLI, native messaging, Vue.js, C#)', fr: 'Réalisation d’environ 60 % d’une solution qui permet de signer des documents depuis le navigateur (extension, CLI, native messaging, Vue.js, C#)' },
@@ -18,7 +18,7 @@ export const experiences: Experience[] = [
       { en: 'Resolved 200+ customer incidents, working directly with customers from the first report to the fix', fr: 'Résolution de 200+ incidents clients, en lien direct avec les clients, du premier signalement jusqu’au correctif' },
       { en: 'Use AI coding agents (Claude Code), with shared skills and MCP integrations, to speed up coding, reviews, tests, documentation and backlog writing', fr: 'Utilisation d’agents de code IA (Claude Code), avec des skills partagés et des intégrations MCP, pour gagner du temps sur le code, les revues, les tests et la documentation' }
     ],
-    stack: ['Capacitor','Vue.js','TypeScript','Java','Swift','Xamarin','ASP.NET','UWP','WPF','iText','Pdfium','OpenID Connect','Entra ID','Keycloak','Azure DevOps','Claude Code']
+    stack: ['Capacitor','Vue.js','TypeScript','Java','Swift','Xamarin','ASP.NET','UWP','WPF','iText','Pdfium','OpenID Connect','Entra ID','Keycloak','ProConnect','Azure DevOps','Claude Code']
   },
   {
     company: { en: 'NeoLedge', fr: 'NeoLedge' },

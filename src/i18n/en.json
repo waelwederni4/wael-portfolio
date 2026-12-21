@@ -41,7 +41,7 @@
       },
       "backend": {
         "title": ".NET & identity",
-        "text": "C# / ASP.NET services and REST APIs, with OpenID Connect sign-in through Microsoft Entra ID and Keycloak."
+        "text": "C# / ASP.NET services and REST APIs, with OpenID Connect sign-in through Microsoft Entra ID, Keycloak and ProConnect."
       }
     }
   },

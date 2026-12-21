@@ -3,7 +3,7 @@ export const skills = {
   technologies: [
     'Capacitor', 'Vue.js', 'Android', 'iOS', 'Flutter', 'Xamarin', '.NET MAUI',
     '.NET', 'ASP.NET', 'UWP', 'WPF', 'Node.js',
-    'OpenID Connect', 'Microsoft Entra ID', 'Keycloak',
+    'OpenID Connect', 'Microsoft Entra ID', 'Keycloak', 'ProConnect', 'Biometric authentication',
     'iText', 'Pdfium', 'PDF Digital Signature',
   ],
   tools: [
