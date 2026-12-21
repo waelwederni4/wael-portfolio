@@ -1,8 +1,8 @@
 {
-  "featured": true,
+  "featured": false,
   "title": {
-    "en": "Elise Mobile — Document Management",
-    "fr": "Elise Mobile — Gestion documentaire"
+    "en": "Elise Mobile (Xamarin) — Document Management",
+    "fr": "Elise Mobile (Xamarin) — Gestion documentaire"
   },
   "year": 2022,
   "period": {
@@ -37,8 +37,6 @@
     }
   ],
   "links": {
-    "playstore": "https://play.google.com/store/apps/details?id=fr.archimed.elisemobile",
-    "appstore": "https://apps.apple.com/fr/app/elise-mobile/id539420146",
     "company": "https://neoledge.com"
   },
   "cover": "cover.jpg",

@@ -2,6 +2,95 @@
   "items": [
     {
       "title": {
+        "en": "Elise — Mobile App (Capacitor)",
+        "fr": "Elise — Application mobile (Capacitor)"
+      },
+      "slug": "EliseCapacitor",
+      "type": "mobile",
+      "year": 2025,
+      "featured": true,
+      "period": "",
+      "desc": {
+        "en": "New Elise mobile app for iOS and Android, rebuilt with Capacitor and Vue.js to replace the Xamarin app. As technical lead for mobile, I own its design, development and releases: custom native plugins in Swift and Java, OpenID Connect sign-in (Microsoft Entra ID, Keycloak), QR code server connection, task and workflow inbox (for action, validation, signature), document explorer and the Elise AI assistant that summarises documents and answers questions about them.",
+        "fr": "Nouvelle application mobile Elise pour iOS et Android, refondue avec Capacitor et Vue.js pour remplacer l’application Xamarin. En tant que lead technique mobile, je pilote sa conception, son développement et ses publications : plugins natifs en Swift et Java, authentification OpenID Connect (Microsoft Entra ID, Keycloak), connexion au serveur par QR code, corbeille de tâches et circuits (pour action, validation, signature), explorateur de documents et l’assistant IA Elise qui résume les documents et répond aux questions."
+      },
+      "stack": [
+        "Capacitor",
+        "Vue.js",
+        "TypeScript",
+        "Swift",
+        "Java",
+        "OpenID Connect",
+        "Entra ID",
+        "Keycloak",
+        "Azure DevOps"
+      ],
+      "highlights": [
+        {
+          "en": "Rebuilt the Xamarin app with Capacitor and Vue.js for iOS and Android",
+          "fr": "Refonte de l’application Xamarin avec Capacitor et Vue.js pour iOS et Android"
+        },
+        {
+          "en": "Custom native plugins in Swift and Java: advanced WebView, file download, fingerprint authentication",
+          "fr": "Plugins natifs en Swift et Java : WebView avancée, téléchargement de fichiers, authentification par empreinte"
+        },
+        {
+          "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak; server connection by QR code",
+          "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak ; connexion au serveur par QR code"
+        },
+        {
+          "en": "Task inbox for action, validation and signature, with a document explorer",
+          "fr": "Corbeille de tâches pour action, validation et signature, avec explorateur de documents"
+        },
+        {
+          "en": "Elise AI assistant: document summaries and questions on the selected content",
+          "fr": "Assistant IA Elise : résumé de documents et questions sur le contenu sélectionné"
+        }
+      ],
+      "links": {
+        "playstore": "https://play.google.com/store/apps/details?id=com.neoledge.elisemobile",
+        "appstore": "https://apps.apple.com/fr/app/elise/id6741139124",
+        "company": "https://neoledge.com"
+      },
+      "cover": "projects/mobile/EliseCapacitor/cover.jpg",
+      "media": [
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseCapacitor/screen-01.jpg",
+          "w": 665,
+          "h": 1440,
+          "device": "phone",
+          "caption": {
+            "en": "Home: tasks for action, validation and signature",
+            "fr": "Accueil : tâches pour action, validation et signature"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseCapacitor/screen-02.jpg",
+          "w": 665,
+          "h": 1440,
+          "device": "phone",
+          "caption": {
+            "en": "Server connection, with QR code sign-in",
+            "fr": "Connexion au serveur, avec QR code"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseCapacitor/screen-03.jpg",
+          "w": 665,
+          "h": 1440,
+          "device": "phone",
+          "caption": {
+            "en": "Elise AI assistant",
+            "fr": "Assistant IA Elise"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "eHarmonia — Alarm System Control",
         "fr": "eHarmonia — Contrôle des systèmes d’alarme"
       },
@@ -642,8 +731,6 @@
         }
       ],
       "links": {
-        "playstore": "https://play.google.com/store/apps/details?id=fr.archimed.smartcity",
-        "appstore": "https://apps.apple.com/fr/app/my-elise-city/id1188285312",
         "company": "https://neoledge.com"
       },
       "cover": "projects/mobile/EliseCity/cover.jpg",
@@ -690,128 +777,6 @@
           "caption": {
             "en": "Messages",
             "fr": "Messages"
-          }
-        }
-      ]
-    },
-    {
-      "title": {
-        "en": "Elise Mobile — Document Management",
-        "fr": "Elise Mobile — Gestion documentaire"
-      },
-      "slug": "EliseMobile",
-      "type": "mobile",
-      "year": 2022,
-      "featured": true,
-      "period": {
-        "en": "May 2022 – Present",
-        "fr": "Mai 2022 – Présent"
-      },
-      "desc": {
-        "en": "Mobile app for the Elise Document Management System (DMS), enabling secure remote collaboration, approvals, and decision-making. At NeoLedge, I delivered enhancements and fixes, provided client support, and implemented CI/CD with Microsoft App Center for automated store releases.",
-        "fr": "Application mobile pour le système de gestion documentaire Elise (GED), permettant la collaboration à distance, les circuits de validation et la prise de décision. Chez NeoLedge, j’ai livré des évolutions, corrigé des anomalies, assuré le support client et mis en place des chaînes CI/CD avec Microsoft App Center pour automatiser les déploiements sur les stores."
-      },
-      "stack": [
-        "Xamarin Native",
-        "Android",
-        "iOS",
-        "Microsoft App Center",
-        "CI/CD",
-        "SOAP"
-      ],
-      "highlights": [
-        {
-          "en": "Mobile document access and editing",
-          "fr": "Accès et édition de documents sur mobile"
-        },
-        {
-          "en": "Real-time document synchronization",
-          "fr": "Synchronisation documentaire en temps réel"
-        },
-        {
-          "en": "Secure mobile authentication",
-          "fr": "Authentification mobile sécurisée"
-        },
-        {
-          "en": "Automated app-store deployments (Microsoft App Center)",
-          "fr": "Déploiements automatisés sur les stores (Microsoft App Center)"
-        },
-        {
-          "en": "Cross-platform consistency (Android/iOS)",
-          "fr": "Cohérence multiplateforme (Android/iOS)"
-        }
-      ],
-      "links": {
-        "playstore": "https://play.google.com/store/apps/details?id=fr.archimed.elisemobile",
-        "appstore": "https://apps.apple.com/fr/app/elise-mobile/id539420146",
-        "company": "https://neoledge.com"
-      },
-      "cover": "projects/mobile/EliseMobile/cover.jpg",
-      "media": [
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-01.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Onboarding",
-            "fr": "Onboarding"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-02.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-03.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-04.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-05.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/EliseMobile/screen-06.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
           }
         }
       ]
@@ -956,6 +921,126 @@
           "caption": {
             "en": "Workflow actions",
             "fr": "Actions de workflow"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Elise Mobile (Xamarin) — Document Management",
+        "fr": "Elise Mobile (Xamarin) — Gestion documentaire"
+      },
+      "slug": "EliseMobile",
+      "type": "mobile",
+      "year": 2022,
+      "featured": false,
+      "period": {
+        "en": "May 2022 – Present",
+        "fr": "Mai 2022 – Présent"
+      },
+      "desc": {
+        "en": "Mobile app for the Elise Document Management System (DMS), enabling secure remote collaboration, approvals, and decision-making. At NeoLedge, I delivered enhancements and fixes, provided client support, and implemented CI/CD with Microsoft App Center for automated store releases.",
+        "fr": "Application mobile pour le système de gestion documentaire Elise (GED), permettant la collaboration à distance, les circuits de validation et la prise de décision. Chez NeoLedge, j’ai livré des évolutions, corrigé des anomalies, assuré le support client et mis en place des chaînes CI/CD avec Microsoft App Center pour automatiser les déploiements sur les stores."
+      },
+      "stack": [
+        "Xamarin Native",
+        "Android",
+        "iOS",
+        "Microsoft App Center",
+        "CI/CD",
+        "SOAP"
+      ],
+      "highlights": [
+        {
+          "en": "Mobile document access and editing",
+          "fr": "Accès et édition de documents sur mobile"
+        },
+        {
+          "en": "Real-time document synchronization",
+          "fr": "Synchronisation documentaire en temps réel"
+        },
+        {
+          "en": "Secure mobile authentication",
+          "fr": "Authentification mobile sécurisée"
+        },
+        {
+          "en": "Automated app-store deployments (Microsoft App Center)",
+          "fr": "Déploiements automatisés sur les stores (Microsoft App Center)"
+        },
+        {
+          "en": "Cross-platform consistency (Android/iOS)",
+          "fr": "Cohérence multiplateforme (Android/iOS)"
+        }
+      ],
+      "links": {
+        "company": "https://neoledge.com"
+      },
+      "cover": "projects/mobile/EliseMobile/cover.jpg",
+      "media": [
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-01.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Onboarding",
+            "fr": "Onboarding"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-02.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-03.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-04.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-05.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/EliseMobile/screen-06.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
           }
         }
       ]

@@ -1,0 +1,32 @@
+{
+  "featured": true,
+  "type": "mobile",
+  "title": {
+    "en": "Elise — Mobile App (Capacitor)",
+    "fr": "Elise — Application mobile (Capacitor)"
+  },
+  "year": 2025,
+  "desc": {
+    "en": "New Elise mobile app for iOS and Android, rebuilt with Capacitor and Vue.js to replace the Xamarin app. As technical lead for mobile, I own its design, development and releases: custom native plugins in Swift and Java, OpenID Connect sign-in (Microsoft Entra ID, Keycloak), QR code server connection, task and workflow inbox (for action, validation, signature), document explorer and the Elise AI assistant that summarises documents and answers questions about them.",
+    "fr": "Nouvelle application mobile Elise pour iOS et Android, refondue avec Capacitor et Vue.js pour remplacer l’application Xamarin. En tant que lead technique mobile, je pilote sa conception, son développement et ses publications : plugins natifs en Swift et Java, authentification OpenID Connect (Microsoft Entra ID, Keycloak), connexion au serveur par QR code, corbeille de tâches et circuits (pour action, validation, signature), explorateur de documents et l’assistant IA Elise qui résume les documents et répond aux questions."
+  },
+  "stack": ["Capacitor", "Vue.js", "TypeScript", "Swift", "Java", "OpenID Connect", "Entra ID", "Keycloak", "Azure DevOps"],
+  "highlights": [
+    { "en": "Rebuilt the Xamarin app with Capacitor and Vue.js for iOS and Android", "fr": "Refonte de l’application Xamarin avec Capacitor et Vue.js pour iOS et Android" },
+    { "en": "Custom native plugins in Swift and Java: advanced WebView, file download, fingerprint authentication", "fr": "Plugins natifs en Swift et Java : WebView avancée, téléchargement de fichiers, authentification par empreinte" },
+    { "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak; server connection by QR code", "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak ; connexion au serveur par QR code" },
+    { "en": "Task inbox for action, validation and signature, with a document explorer", "fr": "Corbeille de tâches pour action, validation et signature, avec explorateur de documents" },
+    { "en": "Elise AI assistant: document summaries and questions on the selected content", "fr": "Assistant IA Elise : résumé de documents et questions sur le contenu sélectionné" }
+  ],
+  "links": {
+    "playstore": "https://play.google.com/store/apps/details?id=com.neoledge.elisemobile",
+    "appstore": "https://apps.apple.com/fr/app/elise/id6741139124",
+    "company": "https://neoledge.com"
+  },
+  "cover": "cover.jpg",
+  "media": [
+    { "type": "img", "src": "screen-01.jpg", "w": 665, "h": 1440, "device": "phone", "caption": { "en": "Home: tasks for action, validation and signature", "fr": "Accueil : tâches pour action, validation et signature" } },
+    { "type": "img", "src": "screen-02.jpg", "w": 665, "h": 1440, "device": "phone", "caption": { "en": "Server connection, with QR code sign-in", "fr": "Connexion au serveur, avec QR code" } },
+    { "type": "img", "src": "screen-03.jpg", "w": 665, "h": 1440, "device": "phone", "caption": { "en": "Elise AI assistant", "fr": "Assistant IA Elise" } }
+  ]
+}
