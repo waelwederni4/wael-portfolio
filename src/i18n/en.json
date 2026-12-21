@@ -6,7 +6,8 @@
     "projects": "Projects",
     "contact": "Contact",
     "theme": "Theme",
-    "lang": "Language"
+    "lang": "Language",
+    "cv": "Resume"
   },
   "hero": {
     "hi": "Hi, I’m",
@@ -65,7 +66,9 @@
     "az": "A–Z",
     "za": "Z–A",
     "empty": "No projects match your filters.",
-    "eyebrow": "Selected work"
+    "eyebrow": "Selected work",
+    "showAll": "Show all {n} projects",
+    "showLess": "Show fewer projects"
   },
   "contact": {
     "title": "Contact",

@@ -27,6 +27,10 @@
 
         <!-- Theme Switch and Language Selector -->
         <div class="actions">
+          <a class="cv" :href="cvHref" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 16 7 11l1.4-1.45 2.6 2.6V4h2v8.15l2.6-2.6L17 11l-5 5Zm-6 4q-.82 0-1.41-.59T4 18v-3h2v3h12v-3h2v3q0 .82-.59 1.41T18 20H6Z"/></svg>
+            <span>{{ $t('nav.cv') }}</span>
+          </a>
           <button class="btn icon" @click="toggleTheme" :aria-label="theme === 'dark' ? 'Switch to light' : 'Basculer en sombre'">
             <svg v-if="theme==='dark'" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M21.64 13A9 9 0 1 1 11 2.36 7 7 0 1 0 21.64 13z"/></svg>
             <svg v-else width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M6.76 4.84l-1.8-1.79L3.54 4.46l1.8 1.79L6.76 4.84M1 13h3v-2H1v2m10 10h2v-3h-2v3m7.24-3.16l1.79 1.8l1.41-1.41l-1.79-1.8l-1.41 1.41M20 13h3v-2h-3v2M11 1h2v3h-2V1m7.46 3.54l-1.79 1.8l1.41 1.41l1.8-1.79l-1.42-1.42M4.84 17.24l-1.8 1.79l1.42 1.41l1.79-1.8l-1.41-1.4Z"/></svg>
@@ -54,6 +58,7 @@
 import { ref, reactive, onMounted, onBeforeUnmount, nextTick, computed } from 'vue'
 import { setLocale } from '@/i18n'
 import { assetUrl } from '@/utils/asset'
+import { profile } from '@/data/profile'
 
 type Key = 'hero'|'about'|'exp'|'projects'|'contact'
 const SECTIONS: Key[] = ['hero','about','exp','projects','contact']
@@ -70,6 +75,7 @@ const imgLogo = computed(() =>
     assetUrl(`img/${(theme.value ?? 'dark') === 'dark'
     ? 'logo-dark.png'
     : 'logo-light.png'}`))
+const cvHref = computed(() => assetUrl(lang.value === 'fr' ? profile.cv.fr : profile.cv.en))
 function closeMobile(){ open.value = false }
 function applyTheme(){ document.documentElement.dataset.theme = theme.value; localStorage.setItem('theme', theme.value) }
 function toggleTheme(){ theme.value = theme.value === 'dark' ? 'light' : 'dark'; applyTheme() }
@@ -247,6 +253,34 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cv:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -8px color-mix(in oklab, var(--brand) 70%, transparent);
+}
+
+@media (max-width: 480px) {
+  .cv span { display: none; }
+  .cv { padding: 8px; }
+}
+
+@media (max-width: 400px) {
+  .cv { display: none; }
 }
 
 .btn {

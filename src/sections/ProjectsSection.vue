@@ -26,8 +26,15 @@
     <div v-if="!loading && filtered.length === 0" class="empty">{{ $t('projects.empty') }}</div>
 
     <ul v-else class="grid" aria-label="Projects">
-      <ProjectCard v-for="p in filtered" :key="p.slug + p.type" :p="p" @open="open(p)" @chip="applyChip" />
+      <ProjectCard v-for="p in visible" :key="p.slug + p.type" :p="p" @open="open(p)" @chip="applyChip" />
     </ul>
+
+    <div v-if="canCollapse" class="more-wrap">
+      <button class="more" type="button" :aria-expanded="showAll" @click="showAll = !showAll">
+        {{ showAll ? $t('projects.showLess') : $t('projects.showAll', { n: filtered.length }) }}
+        <svg :class="{ up: showAll }" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m12 15.4-6-6L7.4 8l4.6 4.6L16.6 8 18 9.4l-6 6Z"/></svg>
+      </button>
+    </div>
 
     <ProjectViewer v-if="show" :show="show" :p="current" @close="close" @next="next" @prev="prev" @chip="applyChip" />
   </section>
@@ -95,6 +102,13 @@ const filtered = computed<Project[]>(() => {
   return list
 })
 
+/** Only the first projects are shown until the visitor asks for all of them or starts filtering. */
+const INITIAL_COUNT = 6
+const showAll = ref(false)
+const browsing = computed(() => !!(q.value || '').trim() || type.value !== 'all' || sort.value !== 'newest')
+const canCollapse = computed(() => !browsing.value && filtered.value.length > INITIAL_COUNT)
+const visible = computed(() => (showAll.value || !canCollapse.value) ? filtered.value : filtered.value.slice(0, INITIAL_COUNT))
+
 const open = (p: Project) => {
   const idx = filtered.value.findIndex((x: Project) => x.slug === p.slug && x.type === p.type)
   console.log('Opening project:', p.slug, 'at index:', idx)
@@ -136,7 +150,34 @@ onMounted(loadAll)
 .actionsToolbar {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  svg { width: 20px; height: 20px; transition: transform 0.2s ease; }
+  svg.up { transform: rotate(180deg); }
+
+  &:hover { border-color: var(--brand); transform: translateY(-2px); }
 }
 @media (max-width: 860px) {
   .toolbar {
@@ -150,8 +191,9 @@ onMounted(loadAll)
 
 .search {
   width: 100%;
-  padding: 12px 14px;
-  border-radius: 12px;
+  padding: 12px 16px;
+  border-radius: 999px;
+  font: inherit;
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
@@ -177,30 +219,34 @@ onMounted(loadAll)
 
 .filters {
   display: flex;
-  gap: 4px;
+  gap: 2px;
   align-items: center;
   flex-wrap: wrap;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
 }
 
 .filter {
-  border: 1px solid var(--border);
+  border: 0;
   background: transparent;
-  color: var(--text);
+  color: var(--muted);
   border-radius: 999px;
-  padding: 6px 10px;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
   cursor: pointer;
-  transition: box-shadow 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease;
 }
 
-.filter:hover {
-  border-color: var(--brand);
-  background: color-mix(in oklab, var(--brand) 10%, transparent);
-}
+.filter:hover { color: var(--text); }
 
 .filter[aria-pressed='true'] {
-  border-color: var(--brand);
-  background: color-mix(in oklab, var(--brand) 18%, transparent);
-  box-shadow: inset 0 0 0 3px var(--ring);
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25), inset 0 0 0 1px var(--border);
 }
 
 /* Sorting Dropdown */
@@ -210,8 +256,10 @@ onMounted(loadAll)
 
 .select {
   appearance: none;
-  padding: 10px 34px 10px 12px;
-  border-radius: 12px;
+  padding: 12px 36px 12px 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
   border: 1px solid var(--border);
   background: linear-gradient(to bottom, transparent, transparent) padding-box,
     url('data:image/svg+xml,%3Csvg width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath fill="%23aab2bf" d="M7 10l5 5 5-5z"/%3E%3C/svg%3E') no-repeat right 10px center / 16px 16px, var(--surface);
