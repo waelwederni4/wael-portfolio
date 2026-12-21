@@ -1,43 +1,53 @@
 <template>
-  <li class="card" :data-type="p.type">
-    <!-- Cover Section -->
-    <div class="coverWrap">
-      <div class="cover" @click="$emit('open', p)" :aria-label="title">
-        <img
-          v-if="p.cover"
-          :src="assetUrl(p.cover!)"
-          :alt="`${title} cover`"
-          loading="lazy"
-          decoding="async"
-          sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
-          @load="onImageLoad"
-          class="media"
-          :class="{'loaded': imgLoaded}"
-        />
-      </div>
-
-      <!-- Meta Information Section -->
-      <div class="meta">
-        <p class="title">{{ title }}</p>
-        <div class="sub">{{ subtitle }}</div>
-
-        <!-- Tech Chips (Stack) -->
-        <div class="tech">
-          <span
-            v-for="t in p.stack || []"
-            :key="t"
-            class="chip"
-            @click="$emit('chip', t)"
-            role="button"
-            tabindex="0"
-            aria-label="Filter by technology: {{ t }}"
-          >{{ t }}</span>
-        </div>
-      </div>
+  <li class="card" :class="{ featured: p.featured }" :data-type="p.type">
+    <!-- Cover -->
+    <div class="cover" @click="$emit('open', p)" :aria-label="title">
+      <img
+        v-if="p.cover"
+        :src="assetUrl(p.cover!)"
+        :alt="`${title} cover`"
+        loading="lazy"
+        decoding="async"
+        sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+        @load="onImageLoad"
+        class="media"
+        :class="{ loaded: imgLoaded }"
+      />
+      <span v-if="p.featured" class="badge">{{ t('ui.featured') }}</span>
     </div>
 
-    <!-- Outlined View Button -->
-    <button class="btn view" @click="$emit('open', p)" aria-label="View Project Details">{{ t('ui.view') ?? 'View' }}</button>
+    <!-- Meta -->
+    <div class="body">
+      <div class="sub">{{ subtitle }}</div>
+      <p class="title">{{ title }}</p>
+
+      <div class="tech">
+        <span
+          v-for="s in shownStack"
+          :key="s"
+          class="chip"
+          @click="$emit('chip', s)"
+          @keydown.enter="$emit('chip', s)"
+          role="button"
+          tabindex="0"
+          :aria-label="`Filter by technology: ${s}`"
+        >{{ s }}</span>
+        <span v-if="hiddenCount" class="chip more">+{{ hiddenCount }}</span>
+      </div>
+
+      <div class="actions">
+        <button class="view" @click="$emit('open', p)" aria-label="View Project Details">
+          {{ t('ui.view') ?? 'View' }}
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3 1.4-1.4Z"/></svg>
+        </button>
+        <a v-if="p.links?.appstore" class="store" :href="p.links.appstore" target="_blank" rel="noopener" :aria-label="t('ui.appstore')" :title="t('ui.appstore')" @click.stop>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4Z"/></svg>
+        </a>
+        <a v-if="p.links?.playstore" class="store" :href="p.links.playstore" target="_blank" rel="noopener" :aria-label="t('ui.playstore')" :title="t('ui.playstore')" @click.stop>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3 13.5 12l-9.9 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1Zm11 8.6 2.4-2.4-11.2-6.4 8.8 8.8Zm0 2.2-8.8 8.8L17 15.5l-2.4-2.4Zm5.6-3.3-2.5-1.4-2.6 2.6 2.6 2.6 2.5-1.4c.8-.5.8-1.9 0-2.4Z"/></svg>
+        </a>
+      </div>
+    </div>
   </li>
 </template>
 
@@ -49,6 +59,8 @@ import type { Project, Localized } from '@/types'
 
 const props = defineProps<{ p: Project }>()
 defineEmits(['open', 'chip'])
+
+const MAX_CHIPS = 5
 
 const { locale, t } = ((): any => {
   try { return useI18n() } catch { return { locale: { value: 'en' }, t: (k:string) => k } }
@@ -64,6 +76,8 @@ function l10n(val?: Localized, fallback = ''): string {
 const title = computed(() => l10n(props.p.title, ''))
 const typeLabel = computed(() => t?.(`types.${props.p.type}`) ?? props.p.type)
 const subtitle = computed(() => props.p.year ? `${typeLabel.value} · ${props.p.year}` : typeLabel.value)
+const shownStack = computed(() => (props.p.stack || []).slice(0, MAX_CHIPS))
+const hiddenCount = computed(() => Math.max(0, (props.p.stack || []).length - MAX_CHIPS))
 
 const imgLoaded = ref(false)
 
@@ -75,38 +89,31 @@ function onImageLoad() {
 <style scoped>
 .card {
   list-style: none;
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 20px;
   background: var(--panel);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
-  cursor: pointer;
-}
-
-.coverWrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-  background-color: color-mix(in oklab, var(--brand) 12%, var(--panel));
+  border-color: color-mix(in oklab, var(--brand) 45%, var(--border));
+  box-shadow: 0 24px 48px -24px color-mix(in oklab, var(--brand) 55%, transparent);
+}
+
+.card.featured {
+  border-color: color-mix(in oklab, var(--accent) 35%, var(--border));
 }
 
 .cover {
   position: relative;
   aspect-ratio: 16/10;
   overflow: hidden;
-  border-radius: 8px;
   cursor: pointer;
+  background: var(--surface);
 }
 
 .cover img {
@@ -115,105 +122,133 @@ function onImageLoad() {
   object-fit: cover;
   display: block;
   opacity: 0;
-  transition: opacity 0.3s ease, transform 0.2s ease;
+  transition: opacity 0.3s ease, transform 0.5s ease;
 }
 
-.cover img.loaded {
-  opacity: 1;
+.cover img.loaded { opacity: 1; }
+.card:hover .cover img { transform: scale(1.04); }
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5);
 }
 
-.meta .title {
-  text-align: center;
-  font-weight: 600;
-  margin: 6px;
-  font-size: 1.25rem;
-  color: var(--text);
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px 20px;
+  flex: 1;
 }
 
-.meta .sub {
+.sub {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
   color: var(--muted);
-  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.title {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: var(--text);
 }
 
 .tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .chip {
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 6px 12px;
-  font-size: 0.875rem;
+  padding: 3px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   background: var(--surface);
   color: var(--muted);
-  transition: background 0.3s ease, transform 0.2s ease;
-  cursor: pointer;
-}
-
-.chip:hover {
-  background: color-mix(in oklab, var(--brand) 10%, var(--surface));
-  transform: scale(1.05);
-}
-
-/* Outlined View Button with Subtle Hover Effects */
-.btn {
-  border: 1px solid var(--border);
-  background: var(--brand-Sec);
-  color: white;
-  border-radius: 5px; /* Rounded button for sleek design */
-  padding: 12px 24px;
-  cursor: pointer;
-  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
-  font-weight: 600;
-  width: 100%;
-  text-align: center;
-  font-size: 1rem;
-  letter-spacing: 0.5px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-
-
-.view {
-  align-self: flex-start;
-}
-
-/* Accessibility Improvements */
-.meta .title {
-  font-size: 1.4rem;
-  line-height: 1.4;
-}
-
-.tech .chip {
   cursor: pointer;
   outline: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
-.tech .chip:focus {
-  box-shadow: 0 0 3px 3px rgba(0, 120, 255, 0.4);
+.chip:hover,
+.chip:focus-visible {
+  border-color: var(--brand);
+  color: var(--text);
 }
 
-/* Media Query for Mobile Responsiveness */
-@media (max-width: 768px) {
-  .card {
-    flex-direction: column;
-    gap: 16px;
-    padding: 16px;
-  }
+.chip.more { cursor: default; }
 
-  .cover {
-    width: 100%;
-    height: auto;
-  }
+.actions {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
 
-  .meta {
-    text-align: center;
-  }
+.view {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: auto;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
 
-  .btn {
-    margin-top: 12px;
-  }
+.view svg { width: 16px; height: 16px; transition: transform 0.2s ease; }
+
+.view:hover {
+  background: var(--gradient);
+  border-color: transparent;
+  color: #fff;
+}
+
+.view:hover svg { transform: translateX(3px); }
+
+.store {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.store svg { width: 18px; height: 18px; }
+
+.store:hover {
+  color: var(--text);
+  border-color: var(--brand);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .cover img, .view svg { transition: none; }
+  .card:hover, .card:hover .cover img { transform: none; }
 }
 </style>

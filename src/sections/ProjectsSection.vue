@@ -1,6 +1,7 @@
 <template>
   <section id="projects" class="section">
-    <h2>{{ $t('projects.title') }}</h2>
+    <p class="eyebrow">{{ $t('projects.eyebrow') }}</p>
+    <h2 class="section-title">{{ $t('projects.title') }}</h2>
 
     <div class="toolbar">
       <input v-model="q" type="search" class="search" :placeholder="$t('projects.search') as string" aria-label="Search" />
@@ -130,7 +131,7 @@ onMounted(loadAll)
   grid-template-columns: 1fr auto auto;
   gap: 10px;
   align-items: center;
-  margin: 10px 0 10px;
+  margin: 10px 0 24px;
 }
 .actionsToolbar {
   display: flex;
@@ -227,8 +228,8 @@ onMounted(loadAll)
 /* Grid Layout for Projects */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
   padding: 0px !important;
 }
 
