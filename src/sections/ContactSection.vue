@@ -5,7 +5,7 @@
       <!-- Email -->
       <a class="card" :href="'mailto:' + email">
         <div class="card-header">
-          <i class="fas fa-envelope"></i> <!-- Email Icon -->
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>
           <strong>{{ $t('contact.email') }}</strong>
         </div>
         <span>{{ email }}</span>
@@ -14,7 +14,7 @@
       <!-- Primary Phone -->
       <a class="card" :href="'tel:' + phone">
         <div class="card-header">
-          <i class="fas fa-phone-alt"></i> <!-- Phone Icon -->
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z"/></svg>
           <strong>{{ $t('contact.phone') }}</strong>
         </div>
         <span>{{ phone }}</span>
@@ -23,7 +23,7 @@
       <!-- LinkedIn -->
       <a class="card" :href="links.linkedin" target="_blank" rel="noopener">
         <div class="card-header">
-          <i class="fab fa-linkedin"></i> <!-- LinkedIn Icon -->
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2ZM8.06 19H5.08V9.5h2.98V19ZM6.57 8.2a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46ZM19 19h-2.96v-4.62c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.77 1.2-1.77 2.44V19H9.77V9.5h2.84v1.3h.04a3.12 3.12 0 0 1 2.8-1.54c3 0 3.55 1.97 3.55 4.54V19Z"/></svg>
           <strong>{{ $t('contact.linkedin') }}</strong>
         </div>
         <span>{{ links.linkedin }}</span>
@@ -32,7 +32,7 @@
       <!-- GitHub -->
       <a class="card" :href="links.github" target="_blank" rel="noopener">
         <div class="card-header">
-          <i class="fab fa-github"></i> <!-- GitHub Icon -->
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
           <strong>{{ $t('contact.github') }}</strong>
         </div>
         <span>{{ links.github }}</span>
@@ -88,8 +88,10 @@ const { email, phone, links } = profile
   color: var(--brand-Sec); /* Brand color for headings */
 }
 
-.card-header i {
-  font-size: 18px; /* Icon size */
+.card-header .icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
   color: var(--brand-Sec); /* Brand color for icons */
 }
 
