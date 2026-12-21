@@ -32,10 +32,6 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # OPTIONAL: only if you have the generator script
-      - name: Generate projects index
-        run: npm run gen:projects
-
       - name: Build site
         env:
           NODE_ENV: production

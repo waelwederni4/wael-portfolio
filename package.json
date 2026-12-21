@@ -4,14 +4,16 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npm run build:index && vite --host",
-    "build": "npm run build:index && vite build",
+    "dev": "npm run gen:projects && vite --host",
+    "build": "npm run gen:projects && vite build",
     "postbuild": "node scripts/make-404.js",
     "preview": "vite preview",
-    "build:index": "node scripts/build-index.js",
-    "deploy:docs": "npm run build && rimraf docs && cpy dist/** docs --parents",
     "gen:projects": "node scripts/build-projects.mjs",
     "check:dist": "node scripts/check-dist.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.4.31",
+    "vue-i18n": "^9.13.1"
   },
   "devDependencies": {
     "@types/node": "^24.2.1",
@@ -19,8 +21,6 @@
     "sass": "^1.90.0",
     "sass-embedded": "^1.90.0",
     "typescript": "^5.5.4",
-    "vite": "^5.3.4",
-    "vue": "^3.4.31",
-    "vue-i18n": "^9.13.1"
+    "vite": "^5.3.4"
   }
 }
