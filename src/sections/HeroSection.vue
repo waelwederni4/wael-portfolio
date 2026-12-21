@@ -1,230 +1,225 @@
 <template>
-  <section id="hero" class="section">
+  <section id="hero" class="section hero">
     <div class="wrap">
       <div class="text">
-        <p class="intro muted">{{ $t('hero.hi') }}</p>
-        <h1 class="name">{{ profile.name }}</h1>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>{{ $t('hero.badge') }}</span>
 
-        <!-- Titre animé -->
-        <p class="headline" aria-live="polite">
-          <span>{{ typedTitle }}</span><span class="caret" aria-hidden="true"></span>
-        </p>
+        <p class="intro">{{ $t('hero.hi') }}</p>
+        <h1 class="name">{{ profile.name }}</h1>
+        <p class="headline">{{ title }}</p>
+        <p class="current">{{ $t('hero.current') }}</p>
 
         <div class="actions">
-          <a :href="cvHref" class="btn primary" target="_blank" rel="noopener">{{ $t('hero.download') }}</a>
+          <a :href="cvHref" class="btn primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 16 7 11l1.4-1.45 2.6 2.6V4h2v8.15l2.6-2.6L17 11l-5 5Zm-6 4q-.82 0-1.41-.59T4 18v-3h2v3h12v-3h2v3q0 .82-.59 1.41T18 20H6Z"/></svg>
+            {{ $t('hero.download') }}
+          </a>
           <a href="#contact" class="btn secondary">{{ $t('hero.contact') }}</a>
         </div>
+
+        <ul class="stats" :aria-label="$t('hero.statsLabel')">
+          <li v-for="s in stats" :key="s.key">
+            <strong>{{ s.value }}</strong>
+            <span>{{ $t('hero.stats.' + s.key) }}</span>
+          </li>
+        </ul>
       </div>
 
-      <div class="image-wrapper">
-        <img class="avatar" :src="portraitUrl" :alt="`Portrait of ${profile.name}`" />
+      <div class="visual">
+        <div class="glow" aria-hidden="true"></div>
+        <img class="avatar" :src="portraitUrl" :alt="`Portrait of ${profile.name}`" width="320" height="320" />
       </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import { ref, computed, watch, onBeforeUnmount } from 'vue'
+import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { profile } from '@/data/profile'
 import { assetUrl } from '@/utils/asset'
 
 const { locale } = useI18n()
 
-// i18n
-const titles = computed(() => (locale.value === 'fr' ? profile.titles.fr : profile.titles.en))
-const current = computed(() => (locale.value === 'fr' ? profile.currentRoleFr : profile.currentRoleEn))
+const title = computed(() => (locale.value === 'fr' ? profile.titles.fr : profile.titles.en)[0])
 const portraitUrl = assetUrl('img/portrait.jpg')
 const cvHref = computed(() => assetUrl(locale.value === 'fr' ? profile.cv.fr : profile.cv.en))
 
-// --- Typewriter looping over array ---
-const typedTitle = ref('')
-
-const TYPE_DELAY   = 40   // vitesse de frappe (ms/char)
-const HOLD_DELAY   = 1200 // pause quand le mot/phrase est complet
-const DELETE_DELAY = 20   // vitesse d'effacement
-const GAP_DELAY    = 300  // petite pause entre deux éléments
-
-let timeouts: number[] = []
-let runId = 0
-
-function clearAll() {
-  for (const id of timeouts) clearTimeout(id)
-  timeouts = []
-}
-
-function wait(ms: number) {
-  return new Promise<void>(resolve => {
-    const id = window.setTimeout(resolve, ms)
-    timeouts.push(id)
-  })
-}
-
-async function startLoop() {
-  const myRun = ++runId
-  clearAll()
-
-  const reduced = typeof window !== 'undefined'
-    && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-
-  const list = titles.value?.length ? titles.value : []
-
-  if (!list.length) { typedTitle.value = ''; return }
-
-  if (reduced) {
-    // Accessibilité : pas d’animation, on affiche tout d’un coup séparé par " · "
-    typedTitle.value = list.join(' · ')
-    return
-  }
-
-  // Boucle tant que runId n’a pas changé (changement de langue, unmount, etc.)
-  for (let i = 0; myRun === runId; i = (i + 1) % list.length) {
-    const text = list[i]
-
-    // tape
-    typedTitle.value = ''
-    for (const ch of text) {
-      if (myRun !== runId) return
-      typedTitle.value += ch
-      await wait(TYPE_DELAY)
-    }
-
-    // pause d’affichage
-    await wait(HOLD_DELAY)
-    if (myRun !== runId) return
-
-    // efface
-    while (typedTitle.value.length && myRun === runId) {
-      typedTitle.value = typedTitle.value.slice(0, -1)
-      await wait(DELETE_DELAY)
-    }
-
-    await wait(GAP_DELAY)
-  }
-}
-
-// redémarre si la langue (donc le tableau) change
-watch(titles, () => { startLoop() }, { immediate: true })
-onBeforeUnmount(() => clearAll())
+const stats = [
+  { key: 'years', value: '5+' },
+  { key: 'clients', value: '50+' },
+  { key: 'releases', value: '40+' },
+  { key: 'incidents', value: '200+' },
+]
 </script>
 
-
 <style scoped lang="scss">
-/* General layout */
+.hero {
+  padding: clamp(32px, 8vh, 96px) 0 clamp(40px, 8vh, 88px);
+}
+
 .wrap {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-  animation: fadeIn 1s ease-out;
+  gap: 48px;
 }
 
-.text {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  max-width: 45%;
-}
-
-/* Professional Typography */
-.name {
-  font-size: clamp(28px, 6vw, 40px);
-  font-weight: 700;
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--success) 40%, var(--border));
+  background: color-mix(in oklab, var(--success) 10%, transparent);
   color: var(--text);
-  margin: 0 0 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 0 0 color-mix(in oklab, var(--success) 60%, transparent);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  70% { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+.intro {
+  margin: 24px 0 4px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+
+.name {
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
 }
 
 .headline {
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
   font-weight: 600;
-  color: var(--brand-Sec);
-  font-size: 1.5rem;
-  margin: 12px 0;
-  display: inline-flex;
-  align-items: baseline;
-  white-space: nowrap; /* évite le saut de ligne pendant la frappe */
+  margin: 0 0 8px;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-/* Curseur clignotant */
-.caret {
-  display: inline-block;
-  width: 2px;
-  height: 1em;
-  margin-left: 4px;
-  background: currentColor;
-  animation: caret-blink 1s step-end infinite;
+.current {
+  color: var(--muted);
+  margin: 0 0 28px;
 }
 
-@keyframes caret-blink {
-  50% { opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .caret { display: none; }
-}
-
-.current { margin: 8px 0; }
-
-/* Buttons */
 .actions {
   display: flex;
-  gap: 16px;
-  margin-top: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .btn {
-  text-decoration: none;
-  display: inline-block;
-  padding: 12px 24px;
-  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
   font-weight: 600;
-  letter-spacing: 0.5px;
-  transition: background 0.3s ease, transform 0.3s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+
+  svg { width: 18px; height: 18px; }
 }
 
 .primary {
-  background-color: var(--brand-Sec);
-  color: var(--panel);
-  border: 1px solid var(--brand-Sec);
+  background: var(--gradient);
+  color: #fff;
+  border: 0;
+  box-shadow: 0 8px 24px -8px color-mix(in oklab, var(--brand) 70%, transparent);
 }
 
-.primary:hover { transform: scale(1.05); }
+.primary:hover { transform: translateY(-2px); }
+
 .secondary {
-  background-color: transparent;
-  color: var(--brand-Sec);
-  border: 1px solid var(--brand-Sec);
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
 }
-.secondary:hover { transform: scale(1.05); }
 
-/* Avatar */
-.image-wrapper { position: relative; }
-.avatar {
-  width: clamp(140px, 28vw, 220px);
-  height: auto;
+.secondary:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand);
+}
+
+.stats {
+  list-style: none;
+  padding: 0;
+  margin: 40px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  gap: 32px;
+
+  li { display: flex; flex-direction: column; }
+
+  strong {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  span {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+}
+
+.visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.glow {
+  position: absolute;
+  width: 85%;
+  aspect-ratio: 1;
   border-radius: 50%;
-  border: 3px solid var(--border);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.avatar:hover {
-  transform: scale(1.05);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  background: var(--gradient);
+  filter: blur(70px);
+  opacity: 0.45;
 }
 
-/* Text and Avatar Animation */
-@keyframes fadeIn {
-  0% { opacity: 0; transform: translateY(10px); }
-  100% { opacity: 1; transform: translateY(0); }
+.avatar {
+  position: relative;
+  width: min(320px, 70vw);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 32px;
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5);
 }
 
-/* Muted text color */
-.muted { color: var(--muted); }
+@media (max-width: 900px) {
+  .wrap { grid-template-columns: 1fr; gap: 32px; }
+  .visual { order: -1; justify-items: start; }
+  .avatar { width: 180px; border-radius: 24px; }
+  .glow { width: 200px; left: 0; }
+  .stats { grid-template-columns: repeat(2, auto); gap: 20px 40px; }
+}
 
-/* Responsive */
-@media (max-width: 920px) {
-  .wrap { flex-direction: column-reverse; align-items: flex-start; }
-  .text { max-width: 100%; }
-  .avatar { width: 160px; }
+@media (prefers-reduced-motion: reduce) {
+  .dot { animation: none; }
+  .btn { transition: none; }
 }
 </style>

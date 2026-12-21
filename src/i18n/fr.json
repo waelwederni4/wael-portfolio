@@ -1,11 +1,84 @@
 {
-  "nav": { "home": "Accueil", "about": "À propos", "exp": "Expérience", "projects": "Projets", "contact": "Contact", "theme": "Thème", "lang": "Langue" },
-  "hero": { "hi": "Bonjour, je suis", "title": "Ingénieur Logiciel Mobile & Full Stack · Lead Technique", "current": "Lead Technique Mobile & Signature Électronique @ NeoLedge (juil. 2022 – aujourd’hui)", "download": "Télécharger le CV", "contact": "Contact" },
-  "about": { "title": "À propos", "skills": "Compétences" },
-  "exp": { "title": "Expérience" },
-  "projects": { "title": "Projets", "search": "Rechercher projets, techno, description…", "filters": { "all": "Tous", "mobile": "Mobile", "web": "Web", "desktop": "Desktop" }, "sort": "Trier", "newest": "Plus récent", "oldest": "Plus ancien", "az": "A–Z", "za": "Z–A", "empty": "Aucun projet ne correspond aux filtres." },
-  "contact": { "title": "Contact", "email": "E-mail", "phone": "Téléphone", "linkedin": "LinkedIn", "github": "GitHub" },
-   "ui": {
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "exp": "Expérience",
+    "projects": "Projets",
+    "contact": "Contact",
+    "theme": "Thème",
+    "lang": "Langue"
+  },
+  "hero": {
+    "hi": "Bonjour, je suis",
+    "title": "Ingénieur Logiciel Mobile & Full Stack · Lead Technique",
+    "current": "Lead Technique Mobile & Signature Électronique chez NeoLedge (juil. 2022 – aujourd’hui)",
+    "download": "Télécharger le CV",
+    "contact": "Contact",
+    "badge": "Ouvert aux opportunités en télétravail",
+    "statsLabel": "Chiffres clés",
+    "stats": {
+      "years": "ans d’expérience",
+      "clients": "clients entreprises",
+      "releases": "versions livrées",
+      "incidents": "incidents résolus"
+    }
+  },
+  "about": {
+    "title": "À propos",
+    "skills": "Compétences",
+    "eyebrow": "À propos de moi",
+    "whatIDo": "Ce que je fais",
+    "stack": "Technologies",
+    "services": {
+      "mobile": {
+        "title": "Applications mobiles",
+        "text": "Applications Android et iOS avec Capacitor et Vue.js, et plugins natifs en Swift et Java : WebView, biométrie, authentification sécurisée."
+      },
+      "signature": {
+        "title": "PDF & signature électronique",
+        "text": "Visualisation, annotation et signature de PDF avec iText et Pdfium, signature depuis le navigateur, produit certifié par l’ANCE."
+      },
+      "backend": {
+        "title": ".NET & identité",
+        "text": "Services C# / ASP.NET et API REST, avec authentification OpenID Connect via Microsoft Entra ID et Keycloak."
+      }
+    }
+  },
+  "exp": {
+    "title": "Expérience",
+    "eyebrow": "Parcours",
+    "more": "Voir {n} de plus",
+    "less": "Voir moins"
+  },
+  "projects": {
+    "title": "Projets",
+    "search": "Rechercher projets, techno, description…",
+    "filters": {
+      "all": "Tous",
+      "mobile": "Mobile",
+      "web": "Web",
+      "desktop": "Desktop"
+    },
+    "sort": "Trier",
+    "newest": "Plus récent",
+    "oldest": "Plus ancien",
+    "az": "A–Z",
+    "za": "Z–A",
+    "empty": "Aucun projet ne correspond aux filtres.",
+    "eyebrow": "Réalisations"
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "eyebrow": "Contact",
+    "ctaTitle": "Construisons quelque chose ensemble",
+    "ctaText": "Vous cherchez un ingénieur mobile ou full stack capable de piloter ? Je suis ouvert aux opportunités en télétravail.",
+    "ctaButton": "M’envoyer un e-mail"
+  },
+  "ui": {
     "view": "Voir",
     "overview": "Aperçu",
     "media": "Médias",
@@ -18,11 +91,21 @@
     "downloadCover": "Télécharger la couverture",
     "stack": "Technologies",
     "links": "Liens",
-    "timeline": "Chronologie", "fit":"Ajuster", "size":"Taille", "orientation":"Orientation", "zoom":"Zoom", "reset":"Réinitialiser" 
+    "timeline": "Chronologie",
+    "fit": "Ajuster",
+    "size": "Taille",
+    "orientation": "Orientation",
+    "zoom": "Zoom",
+    "reset": "Réinitialiser",
+    "featured": "À la une"
   },
   "types": {
     "mobile": "Mobile",
     "web": "Web",
     "desktop": "Desktop"
-  } 
+  },
+  "footer": {
+    "built": "Réalisé avec Vue 3 & Vite",
+    "top": "Retour en haut"
+  }
 }

@@ -1,6 +1,14 @@
 <template>
   <section id="contact" class="section">
-    <h2>{{ $t('contact.title') }}</h2>
+    <div class="cta">
+      <p class="eyebrow">{{ $t('contact.eyebrow') }}</p>
+      <h2 class="cta-title">{{ $t('contact.ctaTitle') }}</h2>
+      <p class="cta-text">{{ $t('contact.ctaText') }}</p>
+      <a class="cta-btn" :href="'mailto:' + email">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>
+        {{ $t('contact.ctaButton') }}
+      </a>
+    </div>
     <div class="grid">
       <!-- Email -->
       <a class="card" :href="'mailto:' + email">
@@ -52,6 +60,49 @@ const { email, phone, links } = profile
   padding: 40px 0;
 }
 
+.cta {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: clamp(32px, 6vw, 64px) 24px;
+  border-radius: 28px;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(600px 240px at 20% 0%, color-mix(in oklab, var(--brand) 22%, transparent), transparent),
+    radial-gradient(600px 240px at 80% 100%, color-mix(in oklab, var(--accent) 22%, transparent), transparent),
+    var(--panel);
+}
+
+.cta-title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+}
+
+.cta-text {
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 12px 32px -10px color-mix(in oklab, var(--brand) 70%, transparent);
+  transition: transform 0.2s ease;
+
+  svg { width: 20px; height: 20px; }
+  &:hover { transform: translateY(-2px); }
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -64,9 +115,9 @@ const { email, phone, links } = profile
   display: flex;
   flex-direction: column;
   gap: 6px;
-  padding: 16px;
-  border: 1px solid var(--brand-Sec);
-  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
   color: var(--text);
   text-decoration: none;
   background: var(--panel);
@@ -76,7 +127,7 @@ const { email, phone, links } = profile
 .card:hover {
   transform: translateY(-4px); /* Slight hover effect */
   background-color: var(--surface); /* Slight background color change on hover */
-  box-shadow: 0 4px 12px var(--brand-Sec); /* Box shadow on hover */
+  border-color: color-mix(in oklab, var(--brand) 45%, var(--border));
 }
 
 /* Card Header (Icon + Title) */

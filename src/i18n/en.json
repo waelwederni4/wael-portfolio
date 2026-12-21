@@ -1,10 +1,83 @@
 {
-  "nav": { "home": "Home", "about": "About", "exp": "Experience", "projects": "Projects", "contact": "Contact", "theme": "Theme", "lang": "Language" },
-  "hero": { "hi": "Hi, I’m", "title": "Mobile & Full Stack Software Engineer · Technical Lead", "current": "Technical Lead, Mobile & Digital Signature @ NeoLedge (Jul 2022 – present)", "download": "Download CV", "contact": "Contact" },
-  "about": { "title": "About", "skills": "Skills" },
-  "exp": { "title": "Experience" },
-  "projects": { "title": "Projects", "search": "Search projects, tech, description…", "filters": { "all": "All", "mobile": "Mobile", "web": "Web", "desktop": "Desktop" }, "sort": "Sort", "newest": "Newest", "oldest": "Oldest", "az": "A–Z", "za": "Z–A", "empty": "No projects match your filters." },
-  "contact": { "title": "Contact", "email": "Email", "phone": "Phone", "linkedin": "LinkedIn", "github": "GitHub" },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "exp": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "theme": "Theme",
+    "lang": "Language"
+  },
+  "hero": {
+    "hi": "Hi, I’m",
+    "title": "Mobile & Full Stack Software Engineer · Technical Lead",
+    "current": "Technical Lead, Mobile & Digital Signature at NeoLedge (Jul 2022 – present)",
+    "download": "Download CV",
+    "contact": "Contact",
+    "badge": "Open to remote opportunities",
+    "statsLabel": "Key figures",
+    "stats": {
+      "years": "years of experience",
+      "clients": "enterprise clients",
+      "releases": "releases shipped",
+      "incidents": "incidents resolved"
+    }
+  },
+  "about": {
+    "title": "About",
+    "skills": "Skills",
+    "eyebrow": "About me",
+    "whatIDo": "What I do",
+    "stack": "Tech stack",
+    "services": {
+      "mobile": {
+        "title": "Mobile apps",
+        "text": "Android and iOS apps with Capacitor and Vue.js, plus native plugins in Swift and Java: WebView, biometrics, secure sign-in."
+      },
+      "signature": {
+        "title": "PDF & digital signature",
+        "text": "PDF viewing, annotation and signing with iText and Pdfium, browser signing, and a product certified with ANCE."
+      },
+      "backend": {
+        "title": ".NET & identity",
+        "text": "C# / ASP.NET services and REST APIs, with OpenID Connect sign-in through Microsoft Entra ID and Keycloak."
+      }
+    }
+  },
+  "exp": {
+    "title": "Experience",
+    "eyebrow": "Career",
+    "more": "Show {n} more",
+    "less": "Show less"
+  },
+  "projects": {
+    "title": "Projects",
+    "search": "Search projects, tech, description…",
+    "filters": {
+      "all": "All",
+      "mobile": "Mobile",
+      "web": "Web",
+      "desktop": "Desktop"
+    },
+    "sort": "Sort",
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "az": "A–Z",
+    "za": "Z–A",
+    "empty": "No projects match your filters.",
+    "eyebrow": "Selected work"
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "eyebrow": "Contact",
+    "ctaTitle": "Let’s build something together",
+    "ctaText": "Looking for a mobile or full stack engineer who can lead? I’m open to remote opportunities and happy to talk.",
+    "ctaButton": "Send me an email"
+  },
   "ui": {
     "view": "View",
     "overview": "Overview",
@@ -19,12 +92,20 @@
     "stack": "Tech stack",
     "links": "Links",
     "timeline": "Timeline",
-    "fit":"Fit", "size":"Size", "orientation":"Orientation", "zoom":"Zoom", "reset":"Reset"
+    "fit": "Fit",
+    "size": "Size",
+    "orientation": "Orientation",
+    "zoom": "Zoom",
+    "reset": "Reset",
+    "featured": "Featured"
   },
   "types": {
     "mobile": "Mobile",
     "web": "Web",
     "desktop": "Desktop"
+  },
+  "footer": {
+    "built": "Built with Vue 3 & Vite",
+    "top": "Back to top"
   }
-
 }
