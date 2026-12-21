@@ -1,29 +1,39 @@
 :root {
-  --brand: #2196f3;
-  --brand-Sec: #0f4a7a;
-  --ring: rgba(33, 150, 243, 0.25);
-  --backdrop:rgba(36, 36, 36, 0.5);
+  --brand: #2563eb;
+  --brand-Sec: #1d4ed8;
+  --accent: #0d9488;
+  --success: #16a34a;
+  --gradient: linear-gradient(135deg, #2563eb 0%, #0d9488 100%);
+  --ring: rgba(37, 99, 235, 0.25);
+  --backdrop: rgba(36, 36, 36, 0.5);
   --nav-h: 64px;
   --panel: #ffffff;        /* panels/cards */
-  --border: #e6e8eb;       /* subtle borders */
-  --border-P: #525252;     /* subtle borders */
+  --border: #e4e7ec;       /* subtle borders */
+  --border-strong: #cbd2dc;
+  --border-P: #cbd2dc;
   --text: #0f141b;         /* main text */
-  --muted: #5f6b7a;        /* secondary text */
-  --surface: #f7f9fc;      /* inputs / surfaces */
-  --bg: #f7f7fb;           /* page background */
+  --muted: #5b6676;        /* secondary text */
+  --surface: #f3f5f9;      /* inputs / surfaces */
+  --bg: #f8f9fc;           /* page background */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 :root[data-theme="dark"] {
-  --brand: #2196f3;
-  --brand-Sec: #3e9be7;
-  --ring: rgba(33, 150, 243, 0.25);
-    --backdrop:rgba(233, 232, 232, 0.5);
+  --brand: #3b82f6;
+  --brand-Sec: #60a5fa;
+  --accent: #2dd4bf;
+  --success: #22c55e;
+  --gradient: linear-gradient(135deg, #3b82f6 0%, #14b8a6 100%);
+  --ring: rgba(59, 130, 246, 0.3);
+  --backdrop: rgba(233, 232, 232, 0.5);
 
-  --panel: #0f141b;
-  --border: #243042;
-  --border-P: #243042;    
-  --text: #e6edf3;
-  --muted: #9aa4b2;
-  --surface: #141824;
-  --bg: #0b0f15;
+  --panel: #0e131c;
+  --border: #1e2836;
+  --border-strong: #2b3747;
+  --border-P: #2b3747;
+  --text: #e8edf4;
+  --muted: #95a1b2;
+  --surface: #131a25;
+  --bg: #080b11;
 }

@@ -15,5 +15,26 @@ function setAppVH(){
   window.addEventListener('orientationchange', set)
 }
 setAppVH()
-createApp(App).use(i18n).mount('#app')
+// Fades sections in as they scroll into view (skipped when reduced motion is requested)
+const revealObserver = typeof IntersectionObserver !== 'undefined'
+  ? new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in')
+          revealObserver?.unobserve(entry.target)
+        }
+      }
+    }, { threshold: 0.08 })
+  : null
+
+createApp(App)
+  .use(i18n)
+  .directive('reveal', {
+    mounted(el: HTMLElement) {
+      if (!revealObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+      el.classList.add('reveal')
+      revealObserver.observe(el)
+    },
+  })
+  .mount('#app')
 
