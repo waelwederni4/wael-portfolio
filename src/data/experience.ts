@@ -3,20 +3,22 @@ import type { Experience } from '@/types';
 export const experiences: Experience[] = [
   {
     company: { en: 'NeoLedge', fr: 'NeoLedge' },
-    role: { en: 'Full Stack Engineer & Mobile Developer', fr: 'Ingénieur Full-Stack & Développeur Mobile' },
+    role: { en: 'Mobile & Software Engineer — Technical Lead, Mobile & Digital Signature', fr: 'Ingénieur Mobile & Logiciel — Lead Technique Mobile & Signature Électronique' },
     period: { en: 'Jul 2022 – Present', fr: '07/2022 – Présent' },
     type: 'fulltime',
     bullets: [
-      { en: 'Hybrid mobile app in Vue.js + Capacitor with high-performance native components', fr: 'Application mobile hybride en Vue.js + Capacitor avec composants natifs performants' },
-      { en: 'Custom native plugins (Java/Swift): OIDC login, advanced WebView, downloads', fr: 'Plugins natifs (Java/Swift) : connexion OIDC, WebView avancé, téléchargements' },
-      { en: 'OIDC auth with Azure AD & Keycloak; token/security flow for Xamarin', fr: 'Auth OIDC avec Azure AD & Keycloak ; flux token/sécurité pour Xamarin' },
-      { en: 'New features for UWP e-signature app; UX optimization', fr: 'Nouvelles fonctionnalités UWP de signature électronique ; optimisation UX' },
-      { en: 'Refactor & upgrade of Xamarin app for performance and stability', fr: 'Refactorisation & upgrade de l’app Xamarin pour performance et stabilité' },
-      { en: 'PDF digital signatures with iText (server) in ASP.NET', fr: 'Signatures PDF numériques avec iText (serveur) en ASP.NET' },
-      { en: 'CI/CD with Azure DevOps; App Center deployments', fr: 'CI/CD avec Azure DevOps ; déploiements App Center' },
-      { en: 'Incident analysis, customer support; SCRUM ceremonies', fr: 'Analyse d’incidents, support client ; cérémonies SCRUM' }
+      { en: 'Lead the design, development and maintenance of the company’s Android and iOS apps (Capacitor, Vue.js), used by 50+ enterprise clients; mentor 2 developers', fr: 'Pilotage de la conception, du développement et de la maintenance des applications Android et iOS (Capacitor, Vue.js), utilisées par 50+ clients entreprises ; encadrement de 2 développeurs' },
+      { en: 'Custom native plugins in Java and Swift: advanced WebView, WebView-to-native bridge, file download, fingerprint authentication', fr: 'Plugins natifs en Java et Swift : WebView avancée, pont WebView-natif, téléchargement de fichiers, authentification par empreinte digitale' },
+      { en: 'OpenID Connect sign-in with Microsoft Entra ID (Azure AD) and Keycloak; resolve redirect URI and mobile callback issues across client environments', fr: 'Authentification OpenID Connect avec Microsoft Entra ID (Azure AD) et Keycloak ; résolution des problèmes de redirect URI et de callback mobile chez les clients' },
+      { en: 'Major updates and migrations of a native Xamarin app, improving stability and performance', fr: 'Mises à jour majeures et migrations d’une application native Xamarin, pour plus de stabilité et de performance' },
+      { en: 'PDF viewing, annotation and digital signature with iText and Pdfium, including server-side signing (ASP.NET) and UWP / WPF e-signature apps', fr: 'Visualisation, annotation et signature électronique de PDF avec iText et Pdfium, dont la signature côté serveur (ASP.NET) et les applications UWP / WPF' },
+      { en: 'Built around 60% of a browser signing solution (browser extension, CLI, native messaging, Vue.js, C#)', fr: 'Réalisation d’environ 60 % d’une solution de signature depuis le navigateur (extension, CLI, native messaging, Vue.js, C#)' },
+      { en: 'Contributed to the product’s certification with the Tunisian National Agency for Electronic Certification (ANCE)', fr: 'Contribution à la certification du produit auprès de l’Agence Nationale de Certification Électronique (ANCE)' },
+      { en: 'Shipped 40+ releases with automated Azure DevOps / App Center pipelines and iOS signing; architecture decisions and code reviews', fr: 'Livraison de 40+ versions via des pipelines Azure DevOps / App Center et la signature iOS ; choix d’architecture et revues de code' },
+      { en: 'Resolved 200+ customer incidents end to end, from diagnosis to fix', fr: 'Résolution de 200+ incidents clients de bout en bout, du diagnostic au correctif' },
+      { en: 'AI-assisted development with Claude Code, reusable agent skills and MCP integrations for coding, reviews, tests, docs and backlog writing', fr: 'Développement assisté par IA avec Claude Code, skills réutilisables et intégrations MCP pour le code, les revues, les tests, la documentation et le backlog' }
     ],
-    stack: ['Vue.js','Capacitor','Java','Swift','Xamarin','ASP.NET','Azure AD','Keycloak','Azure DevOps','iText','UWP']
+    stack: ['Capacitor','Vue.js','TypeScript','Java','Swift','Xamarin','ASP.NET','UWP','WPF','iText','Pdfium','OpenID Connect','Entra ID','Keycloak','Azure DevOps','Claude Code']
   },
   {
     company: { en: 'NeoLedge', fr: 'NeoLedge' },

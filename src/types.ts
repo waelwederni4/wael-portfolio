@@ -21,6 +21,7 @@ export interface Project {
   slug: string
   type: ProjectType
   year: number | null
+  featured?: boolean
   period?: Localized | string
   desc?: Localized | string
   stack?: string[]

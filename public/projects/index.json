@@ -2,129 +2,13 @@
   "items": [
     {
       "title": {
-        "en": "Somatra Cars — Vehicle Marketplace",
-        "fr": "Somatra Cars — Plateforme automobile"
-      },
-      "slug": "CarProducts",
-      "type": "mobile",
-      "year": 2024,
-      "period": {
-        "en": "Aug 2024",
-        "fr": "Août 2024"
-      },
-      "desc": {
-        "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with rich media; buyers browse an interactive gallery with faceted filters and comparisons, message dealers directly, and save favorites/searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
-        "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec médias enrichis ; les acheteurs naviguent dans une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent favoris/recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
-      },
-      "stack": [
-        "Flutter",
-        "Dart",
-        "ASP.NET Core",
-        "REST API",
-        "PostgreSQL"
-      ],
-      "highlights": [
-        {
-          "en": "Interactive gallery with faceted filters & sorting",
-          "fr": "Galerie interactive avec filtres à facettes & tri"
-        },
-        {
-          "en": "Dealer–buyer in-app messaging",
-          "fr": "Messagerie in-app concessionnaire–acheteur"
-        },
-        {
-          "en": "Vehicle comparison (specs & pricing)",
-          "fr": "Comparaison de véhicules (fiches & prix)"
-        },
-        {
-          "en": "Favorites and saved searches",
-          "fr": "Favoris et recherches enregistrées"
-        },
-        {
-          "en": "Listing management (photos, specs, availability)",
-          "fr": "Gestion des annonces (photos, fiches, disponibilité)"
-        }
-      ],
-      "links": {
-        "code": "https://github.com/you/somatra-cars"
-      },
-      "cover": "projects/mobile/CarProducts/cover.jpg",
-      "media": [
-        {
-          "type": "video",
-          "src": "projects/mobile/CarProducts/demo.mp4",
-          "poster": "cover.jpg",
-          "device": "phone",
-          "caption": {
-            "en": "Browse & contact flow",
-            "fr": "Parcours navigation & contact"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/CarProducts/screen-01.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Onboarding",
-            "fr": "Onboarding"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/CarProducts/screen-02.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Gallery & filters",
-            "fr": "Galerie & filtres"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/CarProducts/screen-03.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Vehicle details",
-            "fr": "Fiche véhicule"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/CarProducts/screen-04.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Messaging",
-            "fr": "Messagerie"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/CarProducts/screen-05.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Saved searches & favorites",
-            "fr": "Recherches & favoris"
-          }
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "eHarmonia — Alarm System Control",
         "fr": "eHarmonia — Contrôle des systèmes d’alarme"
       },
       "slug": "eHarmonia",
       "type": "mobile",
       "year": 2024,
+      "featured": true,
       "period": {
         "en": "May 2024 – Present",
         "fr": "Mai 2024 – Présent"
@@ -226,6 +110,7 @@
       "slug": "Elise",
       "type": "web",
       "year": 2024,
+      "featured": false,
       "period": {
         "en": "Jan 2024 – Present",
         "fr": "Janv. 2024 – Présent"
@@ -286,12 +171,219 @@
     },
     {
       "title": {
+        "en": "Somatra Cars — Vehicle Marketplace",
+        "fr": "Somatra Cars — Plateforme automobile"
+      },
+      "slug": "CarProducts",
+      "type": "mobile",
+      "year": 2024,
+      "featured": false,
+      "period": {
+        "en": "Aug 2024",
+        "fr": "Août 2024"
+      },
+      "desc": {
+        "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with rich media; buyers browse an interactive gallery with faceted filters and comparisons, message dealers directly, and save favorites/searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
+        "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec médias enrichis ; les acheteurs naviguent dans une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent favoris/recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
+      },
+      "stack": [
+        "Flutter",
+        "Dart",
+        "ASP.NET Core",
+        "REST API",
+        "PostgreSQL"
+      ],
+      "highlights": [
+        {
+          "en": "Interactive gallery with faceted filters & sorting",
+          "fr": "Galerie interactive avec filtres à facettes & tri"
+        },
+        {
+          "en": "Dealer–buyer in-app messaging",
+          "fr": "Messagerie in-app concessionnaire–acheteur"
+        },
+        {
+          "en": "Vehicle comparison (specs & pricing)",
+          "fr": "Comparaison de véhicules (fiches & prix)"
+        },
+        {
+          "en": "Favorites and saved searches",
+          "fr": "Favoris et recherches enregistrées"
+        },
+        {
+          "en": "Listing management (photos, specs, availability)",
+          "fr": "Gestion des annonces (photos, fiches, disponibilité)"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/you/somatra-cars"
+      },
+      "cover": "projects/mobile/CarProducts/cover.jpg",
+      "media": [
+        {
+          "type": "video",
+          "src": "projects/mobile/CarProducts/demo.mp4",
+          "poster": "projects/mobile/CarProducts/cover.jpg",
+          "device": "phone",
+          "caption": {
+            "en": "Browse & contact flow",
+            "fr": "Parcours navigation & contact"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/CarProducts/screen-01.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Onboarding",
+            "fr": "Onboarding"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/CarProducts/screen-02.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Gallery & filters",
+            "fr": "Galerie & filtres"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/CarProducts/screen-03.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Vehicle details",
+            "fr": "Fiche véhicule"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/CarProducts/screen-04.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Messaging",
+            "fr": "Messagerie"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/CarProducts/screen-05.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Saved searches & favorites",
+            "fr": "Recherches & favoris"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Elise Flow — Secure Electronic Signature",
+        "fr": "Elise Flow — Signature électronique sécurisée"
+      },
+      "slug": "EliseFlow",
+      "type": "desktop",
+      "year": 2023,
+      "featured": true,
+      "period": {
+        "en": "January 2023 – Present",
+        "fr": "Janvier 2023 – Présent"
+      },
+      "desc": {
+        "en": "Application owner for Elise Flow (secure e-signature).\n Led the roadmap and delivery\n designed and maintained the UWP app with iText\n implemented end-to-end signing workflows (pre-validation, preparation, signing, verification)\n enforced security and compliance controls (RBAC, audit trails, tamper-evident PDFs)\n built reusable PDF services (form-field extraction, stamping/watermarking, certification, incremental saves)\n integrated SOAP/REST backends\n established CI/CD and release management\n handled L2/L3 support and incident response\n produced documentation, trained internal teams, and tracked quality KPIs (crash-free rate, lead time, MTTR).",
+        "fr": "Responsable applicatif d’Elise Flow (signature électronique sécurisée).\n Pilotage de la roadmap et des livraisons \n conception et maintenance de l’application UWP avec iText \n mise en œuvre de workflows de signature de bout en bout (pré-validation, préparation, signature, vérification) \n mise en place de contrôles de sécurité et de conformité (RBAC, traces d’audit, PDF à altération détectable) \n développement de services PDF réutilisables (extraction de champs, tampons/filigranes, certification, enregistrements incrémentaux) \n intégration avec des backends SOAP/REST \n mise en place du CI/CD et gestion des releases \n support N2/N3 et gestion des incidents \n documentation, formation des équipes internes et suivi des KPIs qualité (crash-free rate, lead time, MTTR)."
+      },
+      "stack": [
+        "UWP",
+        "WPF",
+        "ASP.NET Core",
+        "SOAP",
+        "iText",
+        "Pdfium",
+        "Vue.js",
+        "C#",
+        "PDF Processing",
+        "CI/CD"
+      ],
+      "highlights": [
+        {
+          "en": "Built around 60% of browser-based signing: browser extension, CLI and native messaging host (Vue.js, C#)",
+          "fr": "Réalisation d’environ 60 % de la signature depuis le navigateur : extension, CLI et native messaging host (Vue.js, C#)"
+        },
+        {
+          "en": "Contributed to the product’s certification with ANCE (Tunisian National Agency for Electronic Certification)",
+          "fr": "Contribution à la certification du produit auprès de l’ANCE (Agence Nationale de Certification Électronique)"
+        },
+        {
+          "en": "Application ownership: roadmap, delivery, release management",
+          "fr": "Responsabilité applicative : roadmap, livraisons, gestion des releases"
+        },
+        {
+          "en": "Secure e-signature workflows with RBAC and audit trails",
+          "fr": "Workflows de signature sécurisés avec RBAC et traces d’audit"
+        },
+        {
+          "en": "Reusable PDF services: form fields, stamping, certification",
+          "fr": "Services PDF réutilisables : champs, tampons, certification"
+        },
+        {
+          "en": "Integration with SOAP/REST backends and automation via CI/CD",
+          "fr": "Intégration aux backends SOAP/REST et automatisation via CI/CD"
+        },
+        {
+          "en": "L2/L3 support, incident response, and KPI tracking (MTTR, crash-free)",
+          "fr": "Support N2/N3, gestion d’incidents et suivi des KPIs (MTTR, crash-free)"
+        }
+      ],
+      "links": {
+        "company": "https://neoledge.com"
+      },
+      "cover": "projects/desktop/EliseFlow/cover.jpg",
+      "media": [
+        {
+          "type": "img",
+          "src": "projects/desktop/EliseFlow/screen-01.jpg",
+          "w": 1920,
+          "h": 1080,
+          "device": "desktop",
+          "caption": {
+            "en": "User Onboarding Flow",
+            "fr": "Onboarding utilisateur"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/desktop/EliseFlow/screen-02.jpg",
+          "w": 1920,
+          "h": 1080,
+          "device": "desktop",
+          "caption": {
+            "en": "Document Workflow Dashboard",
+            "fr": "Tableau de bord des workflows"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Taxi 5 — Driver Management System",
         "fr": "Taxi 5 — Système de gestion chauffeurs"
       },
       "slug": "Taxi5",
       "type": "mobile",
       "year": 2023,
+      "featured": false,
       "period": {
         "en": "Aug 2023",
         "fr": "Août 2023"
@@ -389,6 +481,7 @@
       "slug": "VTCSmartApp",
       "type": "mobile",
       "year": 2023,
+      "featured": false,
       "period": {
         "en": "May 2023",
         "fr": "Mai 2023"
@@ -497,88 +590,13 @@
     },
     {
       "title": {
-        "en": "Elise Flow — Secure Electronic Signature",
-        "fr": "Elise Flow — Signature électronique sécurisée"
-      },
-      "slug": "EliseFlow",
-      "type": "desktop",
-      "year": 2023,
-      "period": {
-        "en": "January 2023 – Present",
-        "fr": "Janvier 2023 – Présent"
-      },
-      "desc": {
-        "en": "Application owner for Elise Flow (secure e-signature).\n Led the roadmap and delivery\n designed and maintained the UWP app with iText\n implemented end-to-end signing workflows (pre-validation, preparation, signing, verification)\n enforced security and compliance controls (RBAC, audit trails, tamper-evident PDFs)\n built reusable PDF services (form-field extraction, stamping/watermarking, certification, incremental saves)\n integrated SOAP/REST backends\n established CI/CD and release management\n handled L2/L3 support and incident response\n produced documentation, trained internal teams, and tracked quality KPIs (crash-free rate, lead time, MTTR).",
-        "fr": "Responsable applicatif d’Elise Flow (signature électronique sécurisée).\n Pilotage de la roadmap et des livraisons \n conception et maintenance de l’application UWP avec iText \n mise en œuvre de workflows de signature de bout en bout (pré-validation, préparation, signature, vérification) \n mise en place de contrôles de sécurité et de conformité (RBAC, traces d’audit, PDF à altération détectable) \n développement de services PDF réutilisables (extraction de champs, tampons/filigranes, certification, enregistrements incrémentaux) \n intégration avec des backends SOAP/REST \n mise en place du CI/CD et gestion des releases \n support N2/N3 et gestion des incidents \n documentation, formation des équipes internes et suivi des KPIs qualité (crash-free rate, lead time, MTTR)."
-      },
-      "stack": [
-        "UWP",
-        "WPF",
-        "ASP.NET Core",
-        "SOAP",
-        "iText",
-        "PDF Processing",
-        "CI/CD"
-      ],
-      "highlights": [
-        {
-          "en": "Application ownership: roadmap, delivery, release management",
-          "fr": "Responsabilité applicative : roadmap, livraisons, gestion des releases"
-        },
-        {
-          "en": "Secure e-signature workflows with RBAC and audit trails",
-          "fr": "Workflows de signature sécurisés avec RBAC et traces d’audit"
-        },
-        {
-          "en": "Reusable PDF services: form fields, stamping, certification",
-          "fr": "Services PDF réutilisables : champs, tampons, certification"
-        },
-        {
-          "en": "Integration with SOAP/REST backends and automation via CI/CD",
-          "fr": "Intégration aux backends SOAP/REST et automatisation via CI/CD"
-        },
-        {
-          "en": "L2/L3 support, incident response, and KPI tracking (MTTR, crash-free)",
-          "fr": "Support N2/N3, gestion d’incidents et suivi des KPIs (MTTR, crash-free)"
-        }
-      ],
-      "links": {
-        "company": "https://neoledge.com"
-      },
-      "cover": "projects/desktop/EliseFlow/cover.jpg",
-      "media": [
-        {
-          "type": "img",
-          "src": "projects/desktop/EliseFlow/screen-01.jpg",
-          "w": 1920,
-          "h": 1080,
-          "device": "desktop",
-          "caption": {
-            "en": "User Onboarding Flow",
-            "fr": "Onboarding utilisateur"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/desktop/EliseFlow/screen-02.jpg",
-          "w": 1920,
-          "h": 1080,
-          "device": "desktop",
-          "caption": {
-            "en": "Document Workflow Dashboard",
-            "fr": "Tableau de bord des workflows"
-          }
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "Elise City – Citizen Engagement & Document Access",
         "fr": "Elise City – Relation Citoyenne & Accès Documentaire"
       },
       "slug": "EliseCity",
       "type": "mobile",
       "year": 2022,
+      "featured": true,
       "period": {
         "en": "May 2022 – Present",
         "fr": "Mai 2022 – Présent"
@@ -684,6 +702,7 @@
       "slug": "EliseMobile",
       "type": "mobile",
       "year": 2022,
+      "featured": true,
       "period": {
         "en": "May 2022 – Present",
         "fr": "Mai 2022 – Présent"
@@ -805,6 +824,7 @@
       "slug": "EliseMobilePFE",
       "type": "mobile",
       "year": 2022,
+      "featured": false,
       "period": {
         "en": "Jan–May 2022",
         "fr": "Janv.–mai 2022"
@@ -854,7 +874,7 @@
         {
           "type": "video",
           "src": "projects/mobile/EliseMobilePFE/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/EliseMobilePFE/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Document capture demo",
@@ -948,6 +968,7 @@
       "slug": "baladiti",
       "type": "mobile",
       "year": 2021,
+      "featured": false,
       "period": {
         "en": "May 2021",
         "fr": "Mai 2021"
@@ -995,7 +1016,7 @@
         {
           "type": "video",
           "src": "projects/mobile/baladiti/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/baladiti/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Ticket booking flow",
@@ -1067,6 +1088,7 @@
       "slug": "BlooDon",
       "type": "mobile",
       "year": 2021,
+      "featured": false,
       "period": {
         "en": "Sep 2021",
         "fr": "Sept. 2021"
@@ -1120,7 +1142,7 @@
         {
           "type": "video",
           "src": "projects/mobile/BlooDon/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/BlooDon/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Donation request flow",
@@ -1186,12 +1208,78 @@
     },
     {
       "title": {
+        "en": "Chkoba Card Game",
+        "fr": "Jeu de cartes Chkoba"
+      },
+      "slug": "Chkobaa",
+      "type": "desktop",
+      "year": 2021,
+      "featured": false,
+      "period": {
+        "en": "February 2021",
+        "fr": "Février 2021"
+      },
+      "desc": {
+        "en": "Second-year engineering project: multiplayer desktop app for the traditional Tunisian card game Chkoba over a local network.\n Implemented a client–server architecture with TCP sockets, a rules engine covering legal moves and scoring, real-time game-state synchronization, and a Swing UI. MySQL was used for persistence (players, matches, scores).",
+        "fr": "Projet de deuxième année d’ingénierie : application de bureau multijoueur du jeu de cartes tunisien Chkoba en réseau local.\n Mise en place d’une architecture client-serveur via sockets TCP, d’un moteur de règles (coups légaux et comptage des points), de la synchronisation temps réel de l’état de jeu et d’une interface Swing. MySQL a été utilisé pour la persistance (joueurs, parties, scores)."
+      },
+      "stack": [
+        "Java",
+        "Java Swing",
+        "TCP Sockets",
+        "MySQL",
+        "OOP"
+      ],
+      "highlights": [
+        {
+          "en": "Client–server architecture with TCP sockets",
+          "fr": "Architecture client-serveur avec sockets TCP"
+        },
+        {
+          "en": "Real-time multiplayer state synchronization",
+          "fr": "Synchronisation temps réel pour le multijoueur"
+        },
+        {
+          "en": "Chkoba rules engine (legal moves & scoring)",
+          "fr": "Moteur de règles Chkoba (coups légaux & score)"
+        },
+        {
+          "en": "Desktop UI built with Java Swing",
+          "fr": "Interface de bureau réalisée avec Java Swing"
+        },
+        {
+          "en": "MySQL-backed persistence (players, matches, scores)",
+          "fr": "Persistance MySQL (joueurs, parties, scores)"
+        }
+      ],
+      "links": {
+        "demo": "",
+        "code": ""
+      },
+      "cover": "projects/desktop/Chkobaa/cover.jpg",
+      "media": [
+        {
+          "type": "img",
+          "src": "projects/desktop/Chkobaa/screen-01.jpg",
+          "w": 1920,
+          "h": 1080,
+          "device": "desktop",
+          "caption": {
+            "en": "Game Table (Desktop UI)",
+            "fr": "Table de jeu (UI Desktop)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "CRUD Angular",
         "fr": "CRUD Angular"
       },
       "slug": "CrudAngular",
       "type": "web",
       "year": 2021,
+      "featured": false,
       "period": "",
       "desc": {
         "en": "Admin CRUD with Angular & Node.",
@@ -1289,76 +1377,13 @@
     },
     {
       "title": {
-        "en": "Chkoba Card Game",
-        "fr": "Jeu de cartes Chkoba"
-      },
-      "slug": "Chkobaa",
-      "type": "desktop",
-      "year": 2021,
-      "period": {
-        "en": "February 2021",
-        "fr": "Février 2021"
-      },
-      "desc": {
-        "en": "Second-year engineering project: multiplayer desktop app for the traditional Tunisian card game Chkoba over a local network.\n Implemented a client–server architecture with TCP sockets, a rules engine covering legal moves and scoring, real-time game-state synchronization, and a Swing UI. MySQL was used for persistence (players, matches, scores).",
-        "fr": "Projet de deuxième année d’ingénierie : application de bureau multijoueur du jeu de cartes tunisien Chkoba en réseau local.\n Mise en place d’une architecture client-serveur via sockets TCP, d’un moteur de règles (coups légaux et comptage des points), de la synchronisation temps réel de l’état de jeu et d’une interface Swing. MySQL a été utilisé pour la persistance (joueurs, parties, scores)."
-      },
-      "stack": [
-        "Java",
-        "Java Swing",
-        "TCP Sockets",
-        "MySQL",
-        "OOP"
-      ],
-      "highlights": [
-        {
-          "en": "Client–server architecture with TCP sockets",
-          "fr": "Architecture client-serveur avec sockets TCP"
-        },
-        {
-          "en": "Real-time multiplayer state synchronization",
-          "fr": "Synchronisation temps réel pour le multijoueur"
-        },
-        {
-          "en": "Chkoba rules engine (legal moves & scoring)",
-          "fr": "Moteur de règles Chkoba (coups légaux & score)"
-        },
-        {
-          "en": "Desktop UI built with Java Swing",
-          "fr": "Interface de bureau réalisée avec Java Swing"
-        },
-        {
-          "en": "MySQL-backed persistence (players, matches, scores)",
-          "fr": "Persistance MySQL (joueurs, parties, scores)"
-        }
-      ],
-      "links": {
-        "demo": "",
-        "code": ""
-      },
-      "cover": "projects/desktop/Chkobaa/cover.jpg",
-      "media": [
-        {
-          "type": "img",
-          "src": "projects/desktop/Chkobaa/screen-01.jpg",
-          "w": 1920,
-          "h": 1080,
-          "device": "desktop",
-          "caption": {
-            "en": "Game Table (Desktop UI)",
-            "fr": "Table de jeu (UI Desktop)"
-          }
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "Debt Management System",
         "fr": "Système de gestion de dettes"
       },
       "slug": "GestionDette",
       "type": "desktop",
       "year": 2021,
+      "featured": false,
       "period": {
         "en": "May 2021",
         "fr": "Mai 2021"
@@ -1404,7 +1429,7 @@
         {
           "type": "video",
           "src": "projects/desktop/GestionDette/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/desktop/GestionDette/cover.jpg",
           "device": "desktop",
           "caption": {
             "en": "Walkthrough (ledger & reports)",
@@ -1459,185 +1484,13 @@
     },
     {
       "title": {
-        "en": "AGIS Market",
-        "fr": "AGIS Market"
-      },
-      "slug": "agis-market",
-      "type": "mobile",
-      "year": 2020,
-      "period": {
-        "en": "Aug–Sep 2020",
-        "fr": "Août–sept. 2020"
-      },
-      "desc": {
-        "en": "Two-month engineering internship at AGIS Design.\n Built an Android e-commerce app for apparel with biometric login, an offline cart with background sync, real-time order tracking using Firebase, and a filterable product catalog.\n Delivered end-to-end features across the Android client, a lightweight PHP backend, and local persistence with SQLite.",
-        "fr": "Stage d’ingénierie de deux mois chez AGIS Design.\n Développement d’une application e-commerce Android (prêt-à-porter) avec connexion biométrique, panier hors ligne avec synchronisation en arrière-plan, suivi de commande en temps réel via Firebase et catalogue filtrable.\n Réalisation de bout en bout : client Android, backend PHP léger et persistance locale avec SQLite."
-      },
-      "stack": [
-        "Java",
-        "Android SDK",
-        "PHP",
-        "SQLite",
-        "Firebase"
-      ],
-      "highlights": [
-        {
-          "en": "Biometric authentication for secure login",
-          "fr": "Authentification biométrique pour une connexion sécurisée"
-        },
-        {
-          "en": "Offline cart with background synchronization",
-          "fr": "Panier hors ligne avec synchronisation en arrière-plan"
-        },
-        {
-          "en": "Real-time order status updates (Firebase)",
-          "fr": "Mises à jour des commandes en temps réel (Firebase)"
-        },
-        {
-          "en": "Filterable product catalog (by size, color, price, etc.)",
-          "fr": "Catalogue filtrable (taille, couleur, prix, etc.)"
-        },
-        {
-          "en": "End-to-end delivery: Android client, PHP backend, SQLite storage",
-          "fr": "Delivery bout-en-bout : client Android, backend PHP, stockage SQLite"
-        }
-      ],
-      "links": {
-        "demo": "",
-        "code": ""
-      },
-      "cover": "projects/mobile/agis-market/cover.jpg",
-      "media": [
-        {
-          "type": "video",
-          "src": "projects/mobile/agis-market/demo.mp4",
-          "poster": "cover.jpg",
-          "device": "phone",
-          "caption": {
-            "en": "Purchase flow",
-            "fr": "Parcours d’achat"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-01.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Onboarding",
-            "fr": "Onboarding"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-02.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-03.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Product details",
-            "fr": "Détails produit"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-04.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Filters",
-            "fr": "Filtres"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-05.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Cart (offline)",
-            "fr": "Panier (hors ligne)"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-06.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Checkout",
-            "fr": "Paiement"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-07.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Order tracking",
-            "fr": "Suivi de commande"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-08.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-09.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        },
-        {
-          "type": "img",
-          "src": "projects/mobile/agis-market/screen-10.jpg",
-          "w": 1170,
-          "h": 2532,
-          "device": "phone",
-          "caption": {
-            "en": "Catalog",
-            "fr": "Catalogue"
-          }
-        }
-      ]
-    },
-    {
-      "title": {
         "en": "AGIS Embedded Sales",
         "fr": "AGIS Vente embarquée"
       },
       "slug": "AGISVenteEmbarqué",
       "type": "mobile",
       "year": 2020,
+      "featured": false,
       "period": {
         "en": "Sep–Oct 2020",
         "fr": "sept.–oct. 2020"
@@ -1684,7 +1537,7 @@
         {
           "type": "video",
           "src": "projects/mobile/AGISVenteEmbarqué/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/AGISVenteEmbarqué/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Inventory workflow",
@@ -1860,12 +1713,187 @@
     },
     {
       "title": {
+        "en": "AGIS Market",
+        "fr": "AGIS Market"
+      },
+      "slug": "agis-market",
+      "type": "mobile",
+      "year": 2020,
+      "featured": false,
+      "period": {
+        "en": "Aug–Sep 2020",
+        "fr": "Août–sept. 2020"
+      },
+      "desc": {
+        "en": "Two-month engineering internship at AGIS Design.\n Built an Android e-commerce app for apparel with biometric login, an offline cart with background sync, real-time order tracking using Firebase, and a filterable product catalog.\n Delivered end-to-end features across the Android client, a lightweight PHP backend, and local persistence with SQLite.",
+        "fr": "Stage d’ingénierie de deux mois chez AGIS Design.\n Développement d’une application e-commerce Android (prêt-à-porter) avec connexion biométrique, panier hors ligne avec synchronisation en arrière-plan, suivi de commande en temps réel via Firebase et catalogue filtrable.\n Réalisation de bout en bout : client Android, backend PHP léger et persistance locale avec SQLite."
+      },
+      "stack": [
+        "Java",
+        "Android SDK",
+        "PHP",
+        "SQLite",
+        "Firebase"
+      ],
+      "highlights": [
+        {
+          "en": "Biometric authentication for secure login",
+          "fr": "Authentification biométrique pour une connexion sécurisée"
+        },
+        {
+          "en": "Offline cart with background synchronization",
+          "fr": "Panier hors ligne avec synchronisation en arrière-plan"
+        },
+        {
+          "en": "Real-time order status updates (Firebase)",
+          "fr": "Mises à jour des commandes en temps réel (Firebase)"
+        },
+        {
+          "en": "Filterable product catalog (by size, color, price, etc.)",
+          "fr": "Catalogue filtrable (taille, couleur, prix, etc.)"
+        },
+        {
+          "en": "End-to-end delivery: Android client, PHP backend, SQLite storage",
+          "fr": "Delivery bout-en-bout : client Android, backend PHP, stockage SQLite"
+        }
+      ],
+      "links": {
+        "demo": "",
+        "code": ""
+      },
+      "cover": "projects/mobile/agis-market/cover.jpg",
+      "media": [
+        {
+          "type": "video",
+          "src": "projects/mobile/agis-market/demo.mp4",
+          "poster": "projects/mobile/agis-market/cover.jpg",
+          "device": "phone",
+          "caption": {
+            "en": "Purchase flow",
+            "fr": "Parcours d’achat"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-01.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Onboarding",
+            "fr": "Onboarding"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-02.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-03.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Product details",
+            "fr": "Détails produit"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-04.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Filters",
+            "fr": "Filtres"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-05.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Cart (offline)",
+            "fr": "Panier (hors ligne)"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-06.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Checkout",
+            "fr": "Paiement"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-07.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Order tracking",
+            "fr": "Suivi de commande"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-08.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-09.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        },
+        {
+          "type": "img",
+          "src": "projects/mobile/agis-market/screen-10.jpg",
+          "w": 1170,
+          "h": 2532,
+          "device": "phone",
+          "caption": {
+            "en": "Catalog",
+            "fr": "Catalogue"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Cough Diagnostic System",
         "fr": "Système de diagnostic de toux"
       },
       "slug": "autodiagnostic",
       "type": "mobile",
       "year": 2020,
+      "featured": false,
       "period": {
         "en": "Mar 2020",
         "fr": "Mars 2020"
@@ -1919,7 +1947,7 @@
         {
           "type": "video",
           "src": "projects/mobile/autodiagnostic/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/autodiagnostic/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Recording & analysis flow",
@@ -1980,6 +2008,7 @@
       "slug": "supervisioncarrefour",
       "type": "mobile",
       "year": 2019,
+      "featured": false,
       "period": {
         "en": "Jan–Mar 2019",
         "fr": "Janv.–mars 2019"
@@ -2021,7 +2050,7 @@
         {
           "type": "video",
           "src": "projects/mobile/supervisioncarrefour/demo.mp4",
-          "poster": "cover.jpg",
+          "poster": "projects/mobile/supervisioncarrefour/cover.jpg",
           "device": "phone",
           "caption": {
             "en": "Override request demo",

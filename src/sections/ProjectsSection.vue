@@ -54,7 +54,8 @@ const currentIndex = ref(-1)
 const filtered = computed<Project[]>(() => {
   let list = items.value.slice() || []
   
-  const byYearDesc = (a: Project, b: Project) => (b.year || 0) - (a.year || 0)
+  const byYearDesc = (a: Project, b: Project) =>
+    Number(!!b.featured) - Number(!!a.featured) || (b.year || 0) - (a.year || 0)
   const byYearAsc = (a: Project, b: Project) => (a.year || 0) - (b.year || 0)
   
   const titleStr = (t: Project['title']) => {

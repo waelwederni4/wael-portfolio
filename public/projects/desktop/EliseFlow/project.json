@@ -1,4 +1,5 @@
 {
+  "featured": true,
   "title": {
     "en": "Elise Flow — Secure Electronic Signature",
     "fr": "Elise Flow — Signature électronique sécurisée"
@@ -12,8 +13,16 @@
     "en": "Application owner for Elise Flow (secure e-signature).\n Led the roadmap and delivery\n designed and maintained the UWP app with iText\n implemented end-to-end signing workflows (pre-validation, preparation, signing, verification)\n enforced security and compliance controls (RBAC, audit trails, tamper-evident PDFs)\n built reusable PDF services (form-field extraction, stamping/watermarking, certification, incremental saves)\n integrated SOAP/REST backends\n established CI/CD and release management\n handled L2/L3 support and incident response\n produced documentation, trained internal teams, and tracked quality KPIs (crash-free rate, lead time, MTTR).",
     "fr": "Responsable applicatif d’Elise Flow (signature électronique sécurisée).\n Pilotage de la roadmap et des livraisons \n conception et maintenance de l’application UWP avec iText \n mise en œuvre de workflows de signature de bout en bout (pré-validation, préparation, signature, vérification) \n mise en place de contrôles de sécurité et de conformité (RBAC, traces d’audit, PDF à altération détectable) \n développement de services PDF réutilisables (extraction de champs, tampons/filigranes, certification, enregistrements incrémentaux) \n intégration avec des backends SOAP/REST \n mise en place du CI/CD et gestion des releases \n support N2/N3 et gestion des incidents \n documentation, formation des équipes internes et suivi des KPIs qualité (crash-free rate, lead time, MTTR)."
   },
-  "stack": ["UWP", "WPF", "ASP.NET Core", "SOAP", "iText", "PDF Processing", "CI/CD"],
+  "stack": ["UWP", "WPF", "ASP.NET Core", "SOAP", "iText", "Pdfium", "Vue.js", "C#", "PDF Processing", "CI/CD"],
   "highlights": [
+    {
+      "en": "Built around 60% of browser-based signing: browser extension, CLI and native messaging host (Vue.js, C#)",
+      "fr": "Réalisation d’environ 60 % de la signature depuis le navigateur : extension, CLI et native messaging host (Vue.js, C#)"
+    },
+    {
+      "en": "Contributed to the product’s certification with ANCE (Tunisian National Agency for Electronic Certification)",
+      "fr": "Contribution à la certification du produit auprès de l’ANCE (Agence Nationale de Certification Électronique)"
+    },
     {
       "en": "Application ownership: roadmap, delivery, release management",
       "fr": "Responsabilité applicative : roadmap, livraisons, gestion des releases"

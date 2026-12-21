@@ -79,6 +79,7 @@ function build() {
         slug,
         type,
         year: data.year ?? null,
+        featured: data.featured === true,
         period: data.period ?? '',
         desc: data.desc ?? data.description ?? '',
         stack: Array.isArray(data.stack) ? data.stack : (data.technologies || []),

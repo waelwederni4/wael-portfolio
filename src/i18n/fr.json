@@ -1,6 +1,6 @@
 {
   "nav": { "home": "Accueil", "about": "À propos", "exp": "Expérience", "projects": "Projets", "contact": "Contact", "theme": "Thème", "lang": "Langue" },
-  "hero": { "hi": "Bonjour, je suis", "title": "Ingénieur Logiciel Full-Stack · .NET · Mobile", "current": "Ingénieur Full Stack & Développeur Mobile @ NeoLedge (juil. 2022 – aujourd’hui)", "download": "Télécharger le CV", "contact": "Contact" },
+  "hero": { "hi": "Bonjour, je suis", "title": "Ingénieur Logiciel Mobile & Full Stack · Lead Technique", "current": "Lead Technique Mobile & Signature Électronique @ NeoLedge (juil. 2022 – aujourd’hui)", "download": "Télécharger le CV", "contact": "Contact" },
   "about": { "title": "À propos", "skills": "Compétences" },
   "exp": { "title": "Expérience" },
   "projects": { "title": "Projets", "search": "Rechercher projets, techno, description…", "filters": { "all": "Tous", "mobile": "Mobile", "web": "Web", "desktop": "Desktop" }, "sort": "Trier", "newest": "Plus récent", "oldest": "Plus ancien", "az": "A–Z", "za": "Z–A", "empty": "Aucun projet ne correspond aux filtres." },
