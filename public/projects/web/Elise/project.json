@@ -1,8 +1,8 @@
 {
   "type": "web",
   "title": {
-    "en": "Elise — Enterprise Content Management",
-    "fr": "Elise — Gestion électronique de documents"
+    "en": "Elise: Enterprise Content Management",
+    "fr": "Elise: Gestion électronique de documents"
   },
   "year": 2024,
   "period": {
@@ -10,8 +10,8 @@
     "fr": "Janv. 2024 – Présent"
   },
   "desc": {
-    "en": "Enterprise ECM platform centralizing secure document storage, search, workflow automation, and compliance. I work within a cross-functional Scrum team (PO, Frontend, Backend, QA, UX) to deliver features and fixes each sprint. On the frontend, I build with Vue 3, Vite, and Tailwind CSS; collaborate on backlog refinement and sprint planning; implement user stories; review code; write unit/e2e tests; and support CI/CD and production operations.",
-    "fr": "Plateforme GED d’entreprise centralisant le stockage sécurisé, la recherche, l’automatisation des workflows et la conformité. Je collabore au sein d’une équipe Scrum pluridisciplinaire (PO, Frontend, Backend, QA, UX) pour livrer des fonctionnalités et correctifs à chaque sprint. Côté frontend, je développe avec Vue 3, Vite et Tailwind CSS ; je participe au raffinage du backlog et à la planification de sprint ; j’implémente les user stories ; je relis le code ; j’écris des tests unitaires/e2e ; et je contribue au CI/CD ainsi qu’aux opérations de production."
+    "en": "Enterprise ECM platform centralizing secure document storage, search, workflow automation, and compliance. I work within a cross-functional Scrum team (PO, Frontend, Backend, QA, UX) to deliver features and fixes each sprint. On the frontend, I build with Vue 3, Vite and Tailwind CSS. I also take part in backlog refinement and sprint planning, implement user stories, review code, write unit and end-to-end tests, and help with CI/CD and production support.",
+    "fr": "Plateforme GED d’entreprise centralisant le stockage sécurisé, la recherche, l’automatisation des workflows et la conformité. Je collabore au sein d’une équipe Scrum pluridisciplinaire (PO, Frontend, Backend, QA, UX) pour livrer des fonctionnalités et correctifs à chaque sprint. Côté frontend, je développe avec Vue 3, Vite et Tailwind CSS. Je participe aussi au raffinage du backlog et à la planification des sprints, j’implémente les user stories, je relis le code, j’écris des tests unitaires et end-to-end, et je contribue au CI/CD et au support en production."
   },
   "roles": {
     "en": [

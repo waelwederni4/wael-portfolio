@@ -2,8 +2,8 @@
   "items": [
     {
       "title": {
-        "en": "Elise — Mobile App (Capacitor)",
-        "fr": "Elise — Application mobile (Capacitor)"
+        "en": "Elise: Mobile App (Capacitor)",
+        "fr": "Elise: Application mobile (Capacitor)"
       },
       "slug": "EliseCapacitor",
       "type": "mobile",
@@ -35,8 +35,8 @@
           "fr": "Plugins natifs en Swift et Java : WebView avancée, téléchargement de fichiers, authentification par empreinte"
         },
         {
-          "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak; server connection by QR code",
-          "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak ; connexion au serveur par QR code"
+          "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak, plus server connection by QR code",
+          "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak, et connexion au serveur par QR code"
         },
         {
           "en": "Task inbox for action, validation and signature, with a document explorer",
@@ -91,8 +91,8 @@
     },
     {
       "title": {
-        "en": "eHarmonia — Alarm System Control",
-        "fr": "eHarmonia — Contrôle des systèmes d’alarme"
+        "en": "eHarmonia: Alarm System Control",
+        "fr": "eHarmonia: Contrôle des systèmes d’alarme"
       },
       "slug": "eHarmonia",
       "type": "mobile",
@@ -193,8 +193,8 @@
     },
     {
       "title": {
-        "en": "Elise — Enterprise Content Management",
-        "fr": "Elise — Gestion électronique de documents"
+        "en": "Elise: Enterprise Content Management",
+        "fr": "Elise: Gestion électronique de documents"
       },
       "slug": "Elise",
       "type": "web",
@@ -205,8 +205,8 @@
         "fr": "Janv. 2024 – Présent"
       },
       "desc": {
-        "en": "Enterprise ECM platform centralizing secure document storage, search, workflow automation, and compliance. I work within a cross-functional Scrum team (PO, Frontend, Backend, QA, UX) to deliver features and fixes each sprint. On the frontend, I build with Vue 3, Vite, and Tailwind CSS; collaborate on backlog refinement and sprint planning; implement user stories; review code; write unit/e2e tests; and support CI/CD and production operations.",
-        "fr": "Plateforme GED d’entreprise centralisant le stockage sécurisé, la recherche, l’automatisation des workflows et la conformité. Je collabore au sein d’une équipe Scrum pluridisciplinaire (PO, Frontend, Backend, QA, UX) pour livrer des fonctionnalités et correctifs à chaque sprint. Côté frontend, je développe avec Vue 3, Vite et Tailwind CSS ; je participe au raffinage du backlog et à la planification de sprint ; j’implémente les user stories ; je relis le code ; j’écris des tests unitaires/e2e ; et je contribue au CI/CD ainsi qu’aux opérations de production."
+        "en": "Enterprise ECM platform centralizing secure document storage, search, workflow automation, and compliance. I work within a cross-functional Scrum team (PO, Frontend, Backend, QA, UX) to deliver features and fixes each sprint. On the frontend, I build with Vue 3, Vite and Tailwind CSS. I also take part in backlog refinement and sprint planning, implement user stories, review code, write unit and end-to-end tests, and help with CI/CD and production support.",
+        "fr": "Plateforme GED d’entreprise centralisant le stockage sécurisé, la recherche, l’automatisation des workflows et la conformité. Je collabore au sein d’une équipe Scrum pluridisciplinaire (PO, Frontend, Backend, QA, UX) pour livrer des fonctionnalités et correctifs à chaque sprint. Côté frontend, je développe avec Vue 3, Vite et Tailwind CSS. Je participe aussi au raffinage du backlog et à la planification des sprints, j’implémente les user stories, je relis le code, j’écris des tests unitaires et end-to-end, et je contribue au CI/CD et au support en production."
       },
       "stack": [
         "Vue 3",
@@ -260,8 +260,8 @@
     },
     {
       "title": {
-        "en": "Somatra Cars — Vehicle Marketplace",
-        "fr": "Somatra Cars — Plateforme automobile"
+        "en": "Somatra Cars: Vehicle Marketplace",
+        "fr": "Somatra Cars: Plateforme automobile"
       },
       "slug": "CarProducts",
       "type": "mobile",
@@ -272,8 +272,8 @@
         "fr": "Août 2024"
       },
       "desc": {
-        "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with rich media; buyers browse an interactive gallery with faceted filters and comparisons, message dealers directly, and save favorites/searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
-        "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec médias enrichis ; les acheteurs naviguent dans une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent favoris/recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
+        "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with photos and details. Buyers browse an interactive gallery with filters and comparisons, message dealers directly, and save their favorite cars and searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
+        "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec photos et détails. Les acheteurs parcourent une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent leurs favoris et leurs recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
       },
       "stack": [
         "Flutter",
@@ -378,8 +378,8 @@
     },
     {
       "title": {
-        "en": "Elise Flow — Secure Electronic Signature",
-        "fr": "Elise Flow — Signature électronique sécurisée"
+        "en": "Elise Flow: Secure Electronic Signature",
+        "fr": "Elise Flow: Signature électronique sécurisée"
       },
       "slug": "EliseFlow",
       "type": "desktop",
@@ -466,8 +466,8 @@
     },
     {
       "title": {
-        "en": "Taxi 5 — Driver Management System",
-        "fr": "Taxi 5 — Système de gestion chauffeurs"
+        "en": "Taxi 5: Driver Management System",
+        "fr": "Taxi 5: Système de gestion chauffeurs"
       },
       "slug": "Taxi5",
       "type": "mobile",
@@ -564,8 +564,8 @@
     },
     {
       "title": {
-        "en": "VTC Smart — Driver Management",
-        "fr": "VTC Smart — Gestion des chauffeurs"
+        "en": "VTC Smart: Driver Management",
+        "fr": "VTC Smart: Gestion des chauffeurs"
       },
       "slug": "VTCSmartApp",
       "type": "mobile",
@@ -679,8 +679,8 @@
     },
     {
       "title": {
-        "en": "Elise City – Citizen Engagement & Document Access",
-        "fr": "Elise City – Relation Citoyenne & Accès Documentaire"
+        "en": "Elise City: Citizen Engagement & Document Access",
+        "fr": "Elise City: Relation Citoyenne & Accès Documentaire"
       },
       "slug": "EliseCity",
       "type": "mobile",
@@ -783,8 +783,8 @@
     },
     {
       "title": {
-        "en": "Elise Mobile (Flutter) — Final-Year Project",
-        "fr": "Elise Mobile (Flutter) — Projet de fin d’études"
+        "en": "Elise Mobile (Flutter): Final-Year Project",
+        "fr": "Elise Mobile (Flutter): Projet de fin d’études"
       },
       "slug": "EliseMobilePFE",
       "type": "mobile",
@@ -927,8 +927,8 @@
     },
     {
       "title": {
-        "en": "Elise Mobile (Xamarin) — Document Management",
-        "fr": "Elise Mobile (Xamarin) — Gestion documentaire"
+        "en": "Elise Mobile (Xamarin): Document Management",
+        "fr": "Elise Mobile (Xamarin): Gestion documentaire"
       },
       "slug": "EliseMobile",
       "type": "mobile",
@@ -1047,8 +1047,8 @@
     },
     {
       "title": {
-        "en": "Baladiti — Smart City Services",
-        "fr": "Baladiti — Services de ville intelligente"
+        "en": "Baladiti: Smart City Services",
+        "fr": "Baladiti: Services de ville intelligente"
       },
       "slug": "baladiti",
       "type": "mobile",
@@ -1167,8 +1167,8 @@
     },
     {
       "title": {
-        "en": "BlooDon — Blood Donation Platform",
-        "fr": "BlooDon — Plateforme de don de sang"
+        "en": "BlooDon: Blood Donation Platform",
+        "fr": "BlooDon: Plateforme de don de sang"
       },
       "slug": "BlooDon",
       "type": "mobile",
@@ -1984,8 +1984,8 @@
         "fr": "Mars 2020"
       },
       "desc": {
-        "en": "Engineering project: Android app to record cough audio and upload anonymized samples to a Python backend for signal analysis and risk scoring.\n Pipeline includes quality checks, segmentation, feature extraction, and a binary classifier that outputs a COVID-19 risk indicator for research purposes.\n Research prototype only — not a medical device, not for clinical diagnosis.",
-        "fr": "Projet d’ingénierie : application Android pour enregistrer des toux et envoyer des échantillons anonymisés vers un backend Python pour analyse du signal et estimation de risque.\n Le pipeline comprend contrôles qualité, segmentation, extraction de caractéristiques et un classifieur binaire produisant un indicateur de risque COVID-19 à des fins de recherche.\n Prototype de recherche uniquement — non médical, non destiné au diagnostic clinique."
+        "en": "Engineering project: Android app to record cough audio and upload anonymized samples to a Python backend for signal analysis and risk scoring.\n Pipeline includes quality checks, segmentation, feature extraction, and a binary classifier that outputs a COVID-19 risk indicator for research purposes.\n This was a research prototype only. It is not a medical device and was never meant for clinical diagnosis.",
+        "fr": "Projet d’ingénierie : application Android pour enregistrer des toux et envoyer des échantillons anonymisés vers un backend Python pour analyse du signal et estimation de risque.\n Le pipeline comprend contrôles qualité, segmentation, extraction de caractéristiques et un classifieur binaire produisant un indicateur de risque COVID-19 à des fins de recherche.\n Il s’agit uniquement d’un prototype de recherche. Ce n’est pas un dispositif médical et il n’a jamais été destiné au diagnostic clinique."
       },
       "stack": [
         "Java",

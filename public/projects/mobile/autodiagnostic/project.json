@@ -10,8 +10,8 @@
     "fr": "Mars 2020"
   },
   "desc": {
-    "en": "Engineering project: Android app to record cough audio and upload anonymized samples to a Python backend for signal analysis and risk scoring.\n Pipeline includes quality checks, segmentation, feature extraction, and a binary classifier that outputs a COVID-19 risk indicator for research purposes.\n Research prototype only — not a medical device, not for clinical diagnosis.",
-    "fr": "Projet d’ingénierie : application Android pour enregistrer des toux et envoyer des échantillons anonymisés vers un backend Python pour analyse du signal et estimation de risque.\n Le pipeline comprend contrôles qualité, segmentation, extraction de caractéristiques et un classifieur binaire produisant un indicateur de risque COVID-19 à des fins de recherche.\n Prototype de recherche uniquement — non médical, non destiné au diagnostic clinique."
+    "en": "Engineering project: Android app to record cough audio and upload anonymized samples to a Python backend for signal analysis and risk scoring.\n Pipeline includes quality checks, segmentation, feature extraction, and a binary classifier that outputs a COVID-19 risk indicator for research purposes.\n This was a research prototype only. It is not a medical device and was never meant for clinical diagnosis.",
+    "fr": "Projet d’ingénierie : application Android pour enregistrer des toux et envoyer des échantillons anonymisés vers un backend Python pour analyse du signal et estimation de risque.\n Le pipeline comprend contrôles qualité, segmentation, extraction de caractéristiques et un classifieur binaire produisant un indicateur de risque COVID-19 à des fins de recherche.\n Il s’agit uniquement d’un prototype de recherche. Ce n’est pas un dispositif médical et il n’a jamais été destiné au diagnostic clinique."
   },
   "stack": [
     "Java",

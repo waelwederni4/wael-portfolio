@@ -2,8 +2,8 @@
   "featured": true,
   "type": "mobile",
   "title": {
-    "en": "Elise — Mobile App (Capacitor)",
-    "fr": "Elise — Application mobile (Capacitor)"
+    "en": "Elise: Mobile App (Capacitor)",
+    "fr": "Elise: Application mobile (Capacitor)"
   },
   "year": 2025,
   "desc": {
@@ -14,7 +14,7 @@
   "highlights": [
     { "en": "Rebuilt the Xamarin app with Capacitor and Vue.js for iOS and Android", "fr": "Refonte de l’application Xamarin avec Capacitor et Vue.js pour iOS et Android" },
     { "en": "Custom native plugins in Swift and Java: advanced WebView, file download, fingerprint authentication", "fr": "Plugins natifs en Swift et Java : WebView avancée, téléchargement de fichiers, authentification par empreinte" },
-    { "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak; server connection by QR code", "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak ; connexion au serveur par QR code" },
+    { "en": "OpenID Connect sign-in with Microsoft Entra ID and Keycloak, plus server connection by QR code", "fr": "Authentification OpenID Connect avec Microsoft Entra ID et Keycloak, et connexion au serveur par QR code" },
     { "en": "Task inbox for action, validation and signature, with a document explorer", "fr": "Corbeille de tâches pour action, validation et signature, avec explorateur de documents" },
     { "en": "Elise AI assistant: document summaries and questions on the selected content", "fr": "Assistant IA Elise : résumé de documents et questions sur le contenu sélectionné" }
   ],

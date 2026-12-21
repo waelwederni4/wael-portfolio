@@ -1,8 +1,8 @@
 {
   "type": "mobile",
   "title": {
-    "en": "Somatra Cars — Vehicle Marketplace",
-    "fr": "Somatra Cars — Plateforme automobile"
+    "en": "Somatra Cars: Vehicle Marketplace",
+    "fr": "Somatra Cars: Plateforme automobile"
   },
   "year": 2024,
   "period": {
@@ -10,8 +10,8 @@
     "fr": "Août 2024"
   },
   "desc": {
-    "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with rich media; buyers browse an interactive gallery with faceted filters and comparisons, message dealers directly, and save favorites/searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
-    "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec médias enrichis ; les acheteurs naviguent dans une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent favoris/recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
+    "en": "Freelance build of a cross-platform marketplace for dealerships and buyers. Dealers publish vehicle listings with photos and details. Buyers browse an interactive gallery with filters and comparisons, message dealers directly, and save their favorite cars and searches. Backend services in ASP.NET Core with PostgreSQL expose REST APIs for listings, search, messaging, and user management.",
+    "fr": "Réalisation freelance d’une marketplace reliant concessionnaires et acheteurs. Les concessionnaires publient des annonces avec photos et détails. Les acheteurs parcourent une galerie interactive avec filtres et comparaisons, contactent directement les vendeurs et enregistrent leurs favoris et leurs recherches. Des services backend en ASP.NET Core avec PostgreSQL exposent des API REST pour les annonces, la recherche, la messagerie et la gestion des utilisateurs."
   },
   "stack": ["Flutter", "Dart", "ASP.NET Core", "REST API", "PostgreSQL"],
   "highlights": [
